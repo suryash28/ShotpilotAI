@@ -1,0 +1,54 @@
+[
+    {
+        "product_id": 1,
+        "text": "Product ID: 1\n\nProduct Name: Dell Inspiron 15\n\nDescription:\nLaptop for coding and machine learning\n\nCategory:\nLaptops\n\nBase Price:\n₹75000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: DELL-I15-16-512\nPrice: ₹75000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 2,
+        "text": "Product ID: 2\n\nProduct Name: HP Pavilion 15\n\nDescription:\nLaptop for programming, data analysis and everyday productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹68000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: HP-PAV-16-512\nPrice: ₹68000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 3,
+        "text": "Product ID: 3\n\nProduct Name: Lenovo IdeaPad Slim 5\n\nDescription:\nSlim laptop suitable for coding, office work and data science.\n\nCategory:\nLaptops\n\nBase Price:\n₹72000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: LEN-IPS5-16-512\nPrice: ₹72000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 4,
+        "text": "Product ID: 4\n\nProduct Name: ASUS VivoBook 15\n\nDescription:\nAffordable laptop for students, programming and productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹62000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: ASUS-VB15-16-512\nPrice: ₹62000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 5,
+        "text": "Product ID: 5\n\nProduct Name: Samsung Galaxy S24\n\nDescription:\nPremium smartphone for photography, productivity and everyday use.\n\nCategory:\nSmartphones\n\nBase Price:\n₹74000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: SAM-S24-8-256\nPrice: ₹74000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 6,
+        "text": "Product ID: 6\n\nProduct Name: OnePlus Nord 4\n\nDescription:\nPerformance-focused smartphone with fast charging and modern features.\n\nCategory:\nSmartphones\n\nBase Price:\n₹32000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 128GB Storage\nSKU: OP-NORD4-8-128\nPrice: ₹32000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 7,
+        "text": "Product ID: 7\n\nProduct Name: Redmi Note 14 Pro\n\nDescription:\nMid-range smartphone for entertainment, photography and daily tasks.\n\nCategory:\nSmartphones\n\nBase Price:\n₹28000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: RED-N14P-8-256\nPrice: ₹28000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 8,
+        "text": "Product ID: 8\n\nProduct Name: Sony WH-1000XM5\n\nDescription:\nWireless headphones designed for music, calls and noise isolation.\n\nCategory:\nAudio\n\nBase Price:\n₹29000.0\n\nVariants:\n\nVariant Name: Black\nSKU: SONY-WH5-BLK\nPrice: ₹29000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 9,
+        "text": "Product ID: 9\n\nProduct Name: JBL Tune 770NC\n\nDescription:\nWireless headphones for music, travel and everyday listening.\n\nCategory:\nAudio\n\nBase Price:\n₹6500.0\n\nVariants:\n\nVariant Name: Black\nSKU: JBL-770NC-BLK\nPrice: ₹6500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 10,
+        "text": "Product ID: 10\n\nProduct Name: Logitech K380 Keyboard\n\nDescription:\nCompact wireless keyboard suitable for laptops and office work.\n\nCategory:\nAccessories\n\nBase Price:\n₹3200.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-K380-WL\nPrice: ₹3200.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 11,
+        "text": "Product ID: 11\n\nProduct Name: Logitech M331 Mouse\n\nDescription:\nWireless mouse designed for comfortable everyday computer use.\n\nCategory:\nAccessories\n\nBase Price:\n₹1800.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-M331-WL\nPrice: ₹1800.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 12,
+        "text": "Product ID: 12\n\nProduct Name: LG 24MP60G Monitor\n\nDescription:\n24-inch monitor suitable for programming, office work and entertainment.\n\nCategory:\nMonitors\n\nBase Price:\n₹12500.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: LG-24MP60G\nPrice: ₹12500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 13,
+        "text": "Product ID: 13\n\nProduct Name: Samsung 24-inch Monitor\n\nDescription:\nFull HD monitor suitable for productivity, coding and multimedia.\n\nCategory:\nMonitors\n\nBase Price:\n₹14000.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: SAM-MON-24FHD\nPrice: ₹14000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    }
+]
