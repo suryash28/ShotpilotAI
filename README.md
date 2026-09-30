@@ -1,9 +1,142 @@
 # ShopPilot-AI
 
-ShopPilot-AI is an AI-powered intelligent e-commerce platform designed to combine traditional e-commerce functionality with advanced AI features.
+# 🛍️ ShopPilot-AI
 
-The project is being developed in multiple phases. Currently, Phase 1 focuses on building a strong and scalable e-commerce backend.
+### Agentic AI-Powered E-Commerce Shopping Assistant
 
+ShopPilot-AI is an intelligent e-commerce platform that combines a traditional shopping system with an **Agentic AI Shopping Assistant**.
+
+Instead of requiring users to manually search, compare, add products to cart, apply coupons, and checkout, the AI agent can understand natural-language requirements and assist the customer throughout the complete shopping workflow.
+
+For example:
+
+> "I need a laptop for programming and machine learning."
+
+The agent searches the product catalog, recommends relevant products, provides product information, checks inventory, adds products to the cart, applies coupons, and requires explicit confirmation before completing checkout.
+
+---
+
+# 🎯 Problem Statement
+
+Traditional e-commerce platforms require users to manually perform multiple steps:
+
+1. Search for a product.
+2. Filter and compare products.
+3. Check product information.
+4. Select a product variant.
+5. Check availability.
+6. Add the product to cart.
+7. Apply coupons.
+8. Proceed to checkout.
+
+This becomes difficult for users who know what they want to achieve but do not know which specific product to purchase.
+
+For example:
+
+> "I need an affordable laptop for programming and machine learning."
+
+A traditional website expects the user to search for laptops and manually compare specifications.
+
+ShopPilot-AI solves this problem by providing an **AI shopping agent capable of understanding user intent and executing multiple e-commerce operations through tools.**
+
+---
+
+# 💡 Solution
+
+ShopPilot-AI introduces an **Agentic AI layer** on top of a conventional e-commerce backend.
+
+The AI agent can:
+
+- Understand natural-language shopping requirements.
+- Search the product catalog.
+- Recommend relevant products.
+- Retrieve product details.
+- Check inventory.
+- Add products to the cart.
+- Apply coupons.
+- Display cart information.
+- Perform checkout after explicit confirmation.
+- Reject invalid or unavailable products.
+- Prevent unsupported product specifications from being hallucinated.
+
+The system combines:
+
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Streamlit
+- LangGraph
+- LLM-based tool calling
+- Semantic/RAG-based product search
+- Authentication and authorization
+- AI guardrails
+
+---
+
+# 🏗️ System Architecture
+
+```text
+                         ┌───────────────────────┐
+                         │        USER           │
+                         │                       │
+                         │ Natural Language      │
+                         │ Shopping Requests     │
+                         └───────────┬───────────┘
+                                     │
+                                     ▼
+                    ┌────────────────────────────┐
+                    │    STREAMLIT FRONTEND      │
+                    │                            │
+                    │ Home                       │
+                    │ Products                   │
+                    │ Product Details            │
+                    │ Cart                       │
+                    │ Checkout                   │
+                    │ AI Shopping Assistant      │
+                    └────────────┬───────────────┘
+                                 │
+                              REST API
+                                 │
+                                 ▼
+                    ┌────────────────────────────┐
+                    │      FASTAPI BACKEND       │
+                    │                            │
+                    │ Authentication             │
+                    │ Products                   │
+                    │ Categories                 │
+                    │ Cart                       │
+                    │ Inventory                  │
+                    │ Coupons                    │
+                    │ Orders                     │
+                    │ Reviews                    │
+                    │ Wishlist                   │
+                    └────────────┬───────────────┘
+                                 │
+                 ┌───────────────┴────────────────┐
+                 │                                │
+                 ▼                                ▼
+       ┌───────────────────┐           ┌─────────────────────┐
+       │   SQLAlchemy ORM  │           │    AI AGENT LAYER   │
+       └─────────┬─────────┘           │                     │
+                 │                     │ LangGraph           │
+                 ▼                     │ Tool Calling        │
+       ┌───────────────────┐           │ RAG / Semantic      │
+       │    SQLite DB      │           │ Search              │
+       │                   │           │ Guardrails          │
+       │ Users             │           └──────────┬──────────┘
+       │ Products          │                      │
+       │ Variants          │                      ▼
+       │ Inventory         │           ┌─────────────────────┐
+       │ Cart              │           │     AI TOOLS        │
+       │ Orders            │           │                     │
+       │ Coupons           │           │ Product Search      │
+       │ Reviews           │           │ Recommendation      │
+       │ Wishlist          │           │ Product Details     │
+       └───────────────────┘           │ Inventory Check     │
+                                       │ Add to Cart         │
+                                       │ Apply Coupon        │
+                                       │ Checkout            │
+                                       └─────────────────────┘
 ---
 
 # 🚀 Project Overview
@@ -100,82 +233,3 @@ ShopPilot-AI/
 └── .env
 
 
-                         ┌───────────────────────────┐
-                         │        USER / CUSTOMER    │
-                         │                           │
-                         │  Browse Products          │
-                         │  Search / Filter          │
-                         │  Product Details          │
-                         │  Cart                     │
-                         │  Checkout                 │
-                         │  AI Shopping Assistant    │
-                         └─────────────┬─────────────┘
-                                       │
-                                       ▼
-              ┌─────────────────────────────────────────┐
-              │          STREAMLIT FRONTEND              │
-              │                                         │
-              │  ┌──────────┐  ┌──────────┐             │
-              │  │ Home     │  │ Products │             │
-              │  └──────────┘  └──────────┘             │
-              │                                         │
-              │  ┌──────────┐  ┌──────────┐             │
-              │  │ Cart     │  │ Checkout │             │
-              │  └──────────┘  └──────────┘             │
-              │                                         │
-              │              ┌──────────────────┐       │
-              │              │ 🤖 AI Assistant  │       │
-              │              │   Floating Chat  │       │
-              │              └────────┬─────────┘       │
-              └───────────────────────┼─────────────────┘
-                                      │ HTTP / REST
-                                      ▼
-              ┌─────────────────────────────────────────┐
-              │              FASTAPI BACKEND             │
-              │                                         │
-              │  Authentication                         │
-              │  Product Management                     │
-              │  Category Management                    │
-              │  Cart & Cart Items                      │
-              │  Inventory                              │
-              │  Coupons                                │
-              │  Orders                                 │
-              │  Reviews                                │
-              │  Wishlist                               │
-              └───────────────┬─────────────────────────┘
-                              │
-                ┌─────────────┴──────────────┐
-                │                            │
-                ▼                            ▼
-       ┌──────────────────┐        ┌────────────────────┐
-       │   SQLAlchemy ORM │        │    AI AGENT LAYER  │
-       └────────┬─────────┘        │                    │
-                │                  │ LangGraph          │
-                ▼                  │ Tool Calling       │
-       ┌──────────────────┐        │ RAG / Semantic     │
-       │     SQLite DB    │        │ Search             │
-       │                  │        │ Guardrails         │
-       │ Users            │        └─────────┬──────────┘
-       │ Products         │                  │
-       │ Variants         │                  ▼
-       │ Categories       │        ┌────────────────────┐
-       │ Inventory        │        │     AI TOOLS       │
-       │ Cart             │        │                    │
-       │ Cart Items       │        │ Product Search     │
-       │ Orders           │        │ Recommendations    │
-       │ Coupons          │        │ Product Details    │
-       │ Reviews          │        │ Inventory Check    │
-       │ Wishlist         │        │ Add to Cart        │
-       └──────────────────┘        │ Apply Coupon       │
-                                   │ Checkout           │
-                                   │ Cart Details       │
-                                   └─────────┬──────────┘
-                                             │
-                                             ▼
-                                  ┌────────────────────┐
-                                  │   LLM / HF MODEL   │
-                                  │                    │
-                                  │ Natural Language   │
-                                  │ Understanding      │
-                                  │ Tool Selection     │
-                                  └────────────────────┘
