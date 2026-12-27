@@ -1,3 +1,4 @@
+
 from datetime import datetime, timedelta, timezone
 
 from fastapi import Depends, HTTPException
@@ -9,7 +10,6 @@ from sqlalchemy.orm import Session
 from backend.app.database import get_db
 from backend.app.models.user import User
 
-
 import os
 from dotenv import load_dotenv
 
@@ -19,6 +19,7 @@ SECRET_KEY = os.getenv("SECRET_KEY")
 
 if not SECRET_KEY:
     raise RuntimeError("SECRET_KEY is not configured")
+
 ALGORITHM = "HS256"
 
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
@@ -30,7 +31,11 @@ pwd_context = CryptContext(
     deprecated="auto"
 )
 
+# Mandatory authentication for protected APIs
 bearer_scheme = HTTPBearer()
+
+# Optional authentication for guest-accessible APIs
+optional_bearer_scheme = HTTPBearer(auto_error=False)
 
 
 def hash_password(password: str) -> str:
@@ -96,6 +101,7 @@ def decode_token(token: str) -> dict:
     )
 
 
+# Mandatory authentication
 def get_current_user(
     credentials: HTTPAuthorizationCredentials = Depends(
         bearer_scheme
@@ -144,6 +150,64 @@ def get_current_user(
         )
 
     return user
+
+
+# Optional authentication for guest and logged-in users
+def get_optional_current_user(
+    credentials: HTTPAuthorizationCredentials | None = Depends(
+        optional_bearer_scheme
+    ),
+    db: Session = Depends(get_db)
+) -> User | None:
+
+    # No Authorization header means guest user
+    if credentials is None:
+        return None
+
+    try:
+        payload = decode_token(credentials.credentials)
+
+        if payload.get("type") != "access":
+            raise HTTPException(
+                status_code=401,
+                detail="Invalid access token"
+            )
+
+        user_id = payload.get("sub")
+
+        if not user_id:
+            raise HTTPException(
+                status_code=401,
+                detail="Invalid token"
+            )
+
+        user = db.query(User).filter(
+            User.id == int(user_id)
+        ).first()
+
+        if not user:
+            raise HTTPException(
+                status_code=401,
+                detail="User not found"
+            )
+
+        if not user.is_active:
+            raise HTTPException(
+                status_code=403,
+                detail="User account is inactive"
+            )
+
+        return user
+
+    except HTTPException:
+        raise
+
+    except (JWTError, TypeError, ValueError):
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or expired token"
+        )
+
 
 def require_admin(
     current_user: User = Depends(get_current_user)

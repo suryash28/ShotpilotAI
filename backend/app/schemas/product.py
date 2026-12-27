@@ -1,3 +1,4 @@
+
 from pydantic import BaseModel
 
 
@@ -6,6 +7,7 @@ class ProductCreate(BaseModel):
     description: str | None = None
     price: float
     category_id: int
+    image_url: str | None = None
 
 
 class ProductResponse(BaseModel):
@@ -14,6 +16,7 @@ class ProductResponse(BaseModel):
     description: str | None
     price: float
     category_id: int
+    image_url: str | None = None
     average_rating: float
     review_count: int
 

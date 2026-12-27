@@ -1,54 +1,718 @@
 [
     {
         "product_id": 1,
-        "text": "Product ID: 1\n\nProduct Name: Dell Inspiron 15\n\nDescription:\nLaptop for coding and machine learning\n\nCategory:\nLaptops\n\nBase Price:\n₹75000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: DELL-I15-16-512\nPrice: ₹75000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 1\n\nProduct Name: HP Pavilion 15\n\nDescription:\nLaptop for programming, data analysis and everyday productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹68000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: HP-PAV-16-512\nPrice: ₹68000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 2,
-        "text": "Product ID: 2\n\nProduct Name: HP Pavilion 15\n\nDescription:\nLaptop for programming, data analysis and everyday productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹68000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: HP-PAV-16-512\nPrice: ₹68000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 2\n\nProduct Name: Lenovo IdeaPad Slim 5\n\nDescription:\nSlim laptop suitable for coding, office work and data science.\n\nCategory:\nLaptops\n\nBase Price:\n₹72000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: LEN-IPS5-16-512\nPrice: ₹72000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 3,
-        "text": "Product ID: 3\n\nProduct Name: Lenovo IdeaPad Slim 5\n\nDescription:\nSlim laptop suitable for coding, office work and data science.\n\nCategory:\nLaptops\n\nBase Price:\n₹72000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: LEN-IPS5-16-512\nPrice: ₹72000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 3\n\nProduct Name: ASUS VivoBook 15\n\nDescription:\nAffordable laptop for students, programming and productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹62000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: ASUS-VB15-16-512\nPrice: ₹62000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 4,
-        "text": "Product ID: 4\n\nProduct Name: ASUS VivoBook 15\n\nDescription:\nAffordable laptop for students, programming and productivity.\n\nCategory:\nLaptops\n\nBase Price:\n₹62000.0\n\nVariants:\n\nVariant Name: 16GB RAM / 512GB SSD\nSKU: ASUS-VB15-16-512\nPrice: ₹62000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 4\n\nProduct Name: Samsung Galaxy S24\n\nDescription:\nPremium smartphone for photography, productivity and everyday use.\n\nCategory:\nSmartphones\n\nBase Price:\n₹74000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: SAM-S24-8-256\nPrice: ₹74000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 5,
-        "text": "Product ID: 5\n\nProduct Name: Samsung Galaxy S24\n\nDescription:\nPremium smartphone for photography, productivity and everyday use.\n\nCategory:\nSmartphones\n\nBase Price:\n₹74000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: SAM-S24-8-256\nPrice: ₹74000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 5\n\nProduct Name: OnePlus Nord 4\n\nDescription:\nPerformance-focused smartphone with fast charging and modern features.\n\nCategory:\nSmartphones\n\nBase Price:\n₹32000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 128GB Storage\nSKU: OP-NORD4-8-128\nPrice: ₹32000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 6,
-        "text": "Product ID: 6\n\nProduct Name: OnePlus Nord 4\n\nDescription:\nPerformance-focused smartphone with fast charging and modern features.\n\nCategory:\nSmartphones\n\nBase Price:\n₹32000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 128GB Storage\nSKU: OP-NORD4-8-128\nPrice: ₹32000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 6\n\nProduct Name: Redmi Note 14 Pro\n\nDescription:\nMid-range smartphone for entertainment, photography and daily tasks.\n\nCategory:\nSmartphones\n\nBase Price:\n₹28000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: RED-N14P-8-256\nPrice: ₹28000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 7,
-        "text": "Product ID: 7\n\nProduct Name: Redmi Note 14 Pro\n\nDescription:\nMid-range smartphone for entertainment, photography and daily tasks.\n\nCategory:\nSmartphones\n\nBase Price:\n₹28000.0\n\nVariants:\n\nVariant Name: 8GB RAM / 256GB Storage\nSKU: RED-N14P-8-256\nPrice: ₹28000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 7\n\nProduct Name: Sony WH-1000XM5\n\nDescription:\nWireless headphones designed for music, calls and noise isolation.\n\nCategory:\nAudio\n\nBase Price:\n₹29000.0\n\nVariants:\n\nVariant Name: Black\nSKU: SONY-WH5-BLK\nPrice: ₹29000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 8,
-        "text": "Product ID: 8\n\nProduct Name: Sony WH-1000XM5\n\nDescription:\nWireless headphones designed for music, calls and noise isolation.\n\nCategory:\nAudio\n\nBase Price:\n₹29000.0\n\nVariants:\n\nVariant Name: Black\nSKU: SONY-WH5-BLK\nPrice: ₹29000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 8\n\nProduct Name: JBL Tune 770NC\n\nDescription:\nWireless headphones for music, travel and everyday listening.\n\nCategory:\nAudio\n\nBase Price:\n₹6500.0\n\nVariants:\n\nVariant Name: Black\nSKU: JBL-770NC-BLK\nPrice: ₹6500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 9,
-        "text": "Product ID: 9\n\nProduct Name: JBL Tune 770NC\n\nDescription:\nWireless headphones for music, travel and everyday listening.\n\nCategory:\nAudio\n\nBase Price:\n₹6500.0\n\nVariants:\n\nVariant Name: Black\nSKU: JBL-770NC-BLK\nPrice: ₹6500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 9\n\nProduct Name: Logitech K380 Keyboard\n\nDescription:\nCompact wireless keyboard suitable for laptops and office work.\n\nCategory:\nAccessories\n\nBase Price:\n₹3200.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-K380-WL\nPrice: ₹3200.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 10,
-        "text": "Product ID: 10\n\nProduct Name: Logitech K380 Keyboard\n\nDescription:\nCompact wireless keyboard suitable for laptops and office work.\n\nCategory:\nAccessories\n\nBase Price:\n₹3200.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-K380-WL\nPrice: ₹3200.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 10\n\nProduct Name: Logitech M331 Mouse\n\nDescription:\nWireless mouse designed for comfortable everyday computer use.\n\nCategory:\nAccessories\n\nBase Price:\n₹1800.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-M331-WL\nPrice: ₹1800.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 11,
-        "text": "Product ID: 11\n\nProduct Name: Logitech M331 Mouse\n\nDescription:\nWireless mouse designed for comfortable everyday computer use.\n\nCategory:\nAccessories\n\nBase Price:\n₹1800.0\n\nVariants:\n\nVariant Name: Wireless\nSKU: LOG-M331-WL\nPrice: ₹1800.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 11\n\nProduct Name: LG 24MP60G Monitor\n\nDescription:\n24-inch monitor suitable for programming, office work and entertainment.\n\nCategory:\nMonitors\n\nBase Price:\n₹12500.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: LG-24MP60G\nPrice: ₹12500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 12,
-        "text": "Product ID: 12\n\nProduct Name: LG 24MP60G Monitor\n\nDescription:\n24-inch monitor suitable for programming, office work and entertainment.\n\nCategory:\nMonitors\n\nBase Price:\n₹12500.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: LG-24MP60G\nPrice: ₹12500.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 12\n\nProduct Name: Samsung 24-inch Monitor\n\nDescription:\nFull HD monitor suitable for productivity, coding and multimedia.\n\nCategory:\nMonitors\n\nBase Price:\n₹14000.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: SAM-MON-24FHD\nPrice: ₹14000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     },
     {
         "product_id": 13,
-        "text": "Product ID: 13\n\nProduct Name: Samsung 24-inch Monitor\n\nDescription:\nFull HD monitor suitable for productivity, coding and multimedia.\n\nCategory:\nMonitors\n\nBase Price:\n₹14000.0\n\nVariants:\n\nVariant Name: 24-inch Full HD\nSKU: SAM-MON-24FHD\nPrice: ₹14000.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+        "text": "Product ID: 13\n\nProduct Name: Acer Aspire 3\n\nDescription:\nAcer Aspire 3. Intel i3, 8GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹39999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00013\nPrice: ₹39999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 14,
+        "text": "Product ID: 14\n\nProduct Name: HP 15s\n\nDescription:\nHP 15s. Intel i5, 8GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹45999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00014\nPrice: ₹45999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 15,
+        "text": "Product ID: 15\n\nProduct Name: Dell Inspiron 15\n\nDescription:\nDell Inspiron 15. Intel i5, 16GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹52999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00015\nPrice: ₹52999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 16,
+        "text": "Product ID: 16\n\nProduct Name: Lenovo IdeaPad Slim 3\n\nDescription:\nLenovo IdeaPad Slim 3. Ryzen 5, 16GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹47999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00016\nPrice: ₹47999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 17,
+        "text": "Product ID: 17\n\nProduct Name: ASUS VivoBook 16\n\nDescription:\nASUS VivoBook 16. Intel i5, 16GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹55999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00017\nPrice: ₹55999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 18,
+        "text": "Product ID: 18\n\nProduct Name: HP Pavilion Plus\n\nDescription:\nHP Pavilion Plus. Intel i7, 16GB RAM, 1TB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹74999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00018\nPrice: ₹74999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 19,
+        "text": "Product ID: 19\n\nProduct Name: Dell Vostro 3520\n\nDescription:\nDell Vostro 3520. Intel i5, 8GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹49999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00019\nPrice: ₹49999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 20,
+        "text": "Product ID: 20\n\nProduct Name: Lenovo ThinkBook 14\n\nDescription:\nLenovo ThinkBook 14. Ryzen 7, 16GB RAM, 512GB SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹64999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00020\nPrice: ₹64999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 21,
+        "text": "Product ID: 21\n\nProduct Name: ASUS TUF Gaming F15\n\nDescription:\nASUS TUF Gaming F15. Intel i5, RTX 3050, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹74999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00021\nPrice: ₹74999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 22,
+        "text": "Product ID: 22\n\nProduct Name: Acer Nitro V\n\nDescription:\nAcer Nitro V. Intel i5, RTX 4050, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹84999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00022\nPrice: ₹84999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 23,
+        "text": "Product ID: 23\n\nProduct Name: Lenovo LOQ\n\nDescription:\nLenovo LOQ. Intel i5, RTX 4050, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹89999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00023\nPrice: ₹89999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 24,
+        "text": "Product ID: 24\n\nProduct Name: HP Victus 16\n\nDescription:\nHP Victus 16. Ryzen 7, RTX 4050, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹94999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00024\nPrice: ₹94999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 25,
+        "text": "Product ID: 25\n\nProduct Name: Dell G15 Gaming\n\nDescription:\nDell G15 Gaming. Intel i7, RTX 4050, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹99999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00025\nPrice: ₹99999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 26,
+        "text": "Product ID: 26\n\nProduct Name: ASUS ROG Strix G16\n\nDescription:\nASUS ROG Strix G16. Intel i7, RTX 4060, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹129999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00026\nPrice: ₹129999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 27,
+        "text": "Product ID: 27\n\nProduct Name: Acer Swift Go 14\n\nDescription:\nAcer Swift Go 14. Intel i7, OLED, 16GB RAM. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nLaptops\n\nBase Price:\n₹79999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00027\nPrice: ₹79999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 28,
+        "text": "Product ID: 28\n\nProduct Name: Samsung Galaxy A15\n\nDescription:\nSamsung Galaxy A15. 6GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹15999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00028\nPrice: ₹15999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 29,
+        "text": "Product ID: 29\n\nProduct Name: Samsung Galaxy A35\n\nDescription:\nSamsung Galaxy A35. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹27999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00029\nPrice: ₹27999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 30,
+        "text": "Product ID: 30\n\nProduct Name: Apple iPhone 13\n\nDescription:\nApple iPhone 13. 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹49999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00030\nPrice: ₹49999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 31,
+        "text": "Product ID: 31\n\nProduct Name: Apple iPhone 14\n\nDescription:\nApple iPhone 14. 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹59999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00031\nPrice: ₹59999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 32,
+        "text": "Product ID: 32\n\nProduct Name: Apple iPhone 15\n\nDescription:\nApple iPhone 15. 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹69999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00032\nPrice: ₹69999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 33,
+        "text": "Product ID: 33\n\nProduct Name: OnePlus Nord CE 4\n\nDescription:\nOnePlus Nord CE 4. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹24999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00033\nPrice: ₹24999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 34,
+        "text": "Product ID: 34\n\nProduct Name: OnePlus 12R\n\nDescription:\nOnePlus 12R. 8GB RAM, 256GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹39999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00034\nPrice: ₹39999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 35,
+        "text": "Product ID: 35\n\nProduct Name: Google Pixel 8\n\nDescription:\nGoogle Pixel 8. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹59999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00035\nPrice: ₹59999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 36,
+        "text": "Product ID: 36\n\nProduct Name: Nothing Phone 2a\n\nDescription:\nNothing Phone 2a. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹23999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00036\nPrice: ₹23999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 37,
+        "text": "Product ID: 37\n\nProduct Name: Redmi Note 13\n\nDescription:\nRedmi Note 13. 6GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹16999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00037\nPrice: ₹16999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 38,
+        "text": "Product ID: 38\n\nProduct Name: Realme 12 Pro\n\nDescription:\nRealme 12 Pro. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹25999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00038\nPrice: ₹25999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 39,
+        "text": "Product ID: 39\n\nProduct Name: Motorola Edge 50\n\nDescription:\nMotorola Edge 50. 8GB RAM, 256GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹29999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00039\nPrice: ₹29999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 40,
+        "text": "Product ID: 40\n\nProduct Name: Vivo V30\n\nDescription:\nVivo V30. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹33999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00040\nPrice: ₹33999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 41,
+        "text": "Product ID: 41\n\nProduct Name: OPPO Reno 11\n\nDescription:\nOPPO Reno 11. 8GB RAM, 128GB storage. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartphones\n\nBase Price:\n₹29999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00041\nPrice: ₹29999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 42,
+        "text": "Product ID: 42\n\nProduct Name: Sony WH-CH520\n\nDescription:\nSony WH-CH520. Wireless on-ear headphones. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹4999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00042\nPrice: ₹4999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 43,
+        "text": "Product ID: 43\n\nProduct Name: Boat Rockerz 450\n\nDescription:\nBoat Rockerz 450. Bluetooth headphones. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00043\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 44,
+        "text": "Product ID: 44\n\nProduct Name: Apple AirPods Pro\n\nDescription:\nApple AirPods Pro. Wireless noise cancelling earbuds. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹24999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00044\nPrice: ₹24999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 45,
+        "text": "Product ID: 45\n\nProduct Name: Samsung Galaxy Buds 2\n\nDescription:\nSamsung Galaxy Buds 2. Wireless earbuds. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹8999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00045\nPrice: ₹8999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 46,
+        "text": "Product ID: 46\n\nProduct Name: OnePlus Buds 3\n\nDescription:\nOnePlus Buds 3. Wireless earbuds with ANC. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹5499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00046\nPrice: ₹5499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 47,
+        "text": "Product ID: 47\n\nProduct Name: Realme Buds Air 6\n\nDescription:\nRealme Buds Air 6. Wireless earbuds. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹3299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00047\nPrice: ₹3299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 48,
+        "text": "Product ID: 48\n\nProduct Name: Nothing Ear\n\nDescription:\nNothing Ear. Wireless earbuds with ANC. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹9999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00048\nPrice: ₹9999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 49,
+        "text": "Product ID: 49\n\nProduct Name: Sennheiser HD 450BT\n\nDescription:\nSennheiser HD 450BT. Wireless headphones. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHeadphones & Earbuds\n\nBase Price:\n₹12999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00049\nPrice: ₹12999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 50,
+        "text": "Product ID: 50\n\nProduct Name: Logitech C270 Webcam\n\nDescription:\nLogitech C270 Webcam. 720p USB webcam. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹2499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00050\nPrice: ₹2499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 51,
+        "text": "Product ID: 51\n\nProduct Name: Logitech C920 Webcam\n\nDescription:\nLogitech C920 Webcam. 1080p USB webcam. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹6999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00051\nPrice: ₹6999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 52,
+        "text": "Product ID: 52\n\nProduct Name: SanDisk Ultra 64GB\n\nDescription:\nSanDisk Ultra 64GB. USB 3.0 pen drive. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00052\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 53,
+        "text": "Product ID: 53\n\nProduct Name: SanDisk Ultra 128GB\n\nDescription:\nSanDisk Ultra 128GB. USB 3.0 pen drive. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹1099.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00053\nPrice: ₹1099.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 54,
+        "text": "Product ID: 54\n\nProduct Name: WD Elements 1TB\n\nDescription:\nWD Elements 1TB. External hard drive. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹4499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00054\nPrice: ₹4499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 55,
+        "text": "Product ID: 55\n\nProduct Name: Seagate Expansion 2TB\n\nDescription:\nSeagate Expansion 2TB. External hard drive. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹6499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00055\nPrice: ₹6499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 56,
+        "text": "Product ID: 56\n\nProduct Name: Samsung T7 1TB\n\nDescription:\nSamsung T7 1TB. Portable SSD. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹8999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00056\nPrice: ₹8999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 57,
+        "text": "Product ID: 57\n\nProduct Name: TP-Link Archer T3U\n\nDescription:\nTP-Link Archer T3U. USB WiFi adapter. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00057\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 58,
+        "text": "Product ID: 58\n\nProduct Name: AmazonBasics Laptop Stand\n\nDescription:\nAmazonBasics Laptop Stand. Adjustable laptop stand. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00058\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 59,
+        "text": "Product ID: 59\n\nProduct Name: Anker USB-C Hub\n\nDescription:\nAnker USB-C Hub. Multiport USB hub. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nComputer Accessories\n\nBase Price:\n₹3499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00059\nPrice: ₹3499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 60,
+        "text": "Product ID: 60\n\nProduct Name: Apple iPad 10th Gen\n\nDescription:\nApple iPad 10th Gen. 10.9 inch, 64GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹34999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00060\nPrice: ₹34999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 61,
+        "text": "Product ID: 61\n\nProduct Name: Apple iPad Air\n\nDescription:\nApple iPad Air. 11 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹59999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00061\nPrice: ₹59999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 62,
+        "text": "Product ID: 62\n\nProduct Name: Samsung Galaxy Tab A9\n\nDescription:\nSamsung Galaxy Tab A9. 8.7 inch, 64GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹15999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00062\nPrice: ₹15999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 63,
+        "text": "Product ID: 63\n\nProduct Name: Samsung Galaxy Tab S9 FE\n\nDescription:\nSamsung Galaxy Tab S9 FE. 10.9 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹34999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00063\nPrice: ₹34999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 64,
+        "text": "Product ID: 64\n\nProduct Name: Lenovo Tab M11\n\nDescription:\nLenovo Tab M11. 11 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹17999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00064\nPrice: ₹17999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 65,
+        "text": "Product ID: 65\n\nProduct Name: OnePlus Pad\n\nDescription:\nOnePlus Pad. 11.6 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹32999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00065\nPrice: ₹32999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 66,
+        "text": "Product ID: 66\n\nProduct Name: Xiaomi Pad 6\n\nDescription:\nXiaomi Pad 6. 11 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹26999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00066\nPrice: ₹26999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 67,
+        "text": "Product ID: 67\n\nProduct Name: Realme Pad 2\n\nDescription:\nRealme Pad 2. 11.5 inch, 128GB. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTablets\n\nBase Price:\n₹19999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00067\nPrice: ₹19999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 68,
+        "text": "Product ID: 68\n\nProduct Name: Apple Watch SE\n\nDescription:\nApple Watch SE. GPS smartwatch. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹29999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00068\nPrice: ₹29999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 69,
+        "text": "Product ID: 69\n\nProduct Name: Apple Watch Series 9\n\nDescription:\nApple Watch Series 9. GPS health tracking. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹44999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00069\nPrice: ₹44999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 70,
+        "text": "Product ID: 70\n\nProduct Name: Samsung Galaxy Watch 6\n\nDescription:\nSamsung Galaxy Watch 6. AMOLED smartwatch. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹24999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00070\nPrice: ₹24999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 71,
+        "text": "Product ID: 71\n\nProduct Name: Amazfit GTR 4\n\nDescription:\nAmazfit GTR 4. GPS fitness tracking. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹16999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00071\nPrice: ₹16999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 72,
+        "text": "Product ID: 72\n\nProduct Name: Noise ColorFit Pro 5\n\nDescription:\nNoise ColorFit Pro 5. AMOLED smartwatch. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹3999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00072\nPrice: ₹3999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 73,
+        "text": "Product ID: 73\n\nProduct Name: Boat Wave Call 2\n\nDescription:\nBoat Wave Call 2. Bluetooth calling. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00073\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 74,
+        "text": "Product ID: 74\n\nProduct Name: Fire-Boltt Phoenix\n\nDescription:\nFire-Boltt Phoenix. Bluetooth calling. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹1799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00074\nPrice: ₹1799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 75,
+        "text": "Product ID: 75\n\nProduct Name: Garmin Forerunner 55\n\nDescription:\nGarmin Forerunner 55. GPS running watch. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSmartwatches\n\nBase Price:\n₹21999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00075\nPrice: ₹21999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 76,
+        "text": "Product ID: 76\n\nProduct Name: Sony DualSense Controller\n\nDescription:\nSony DualSense Controller. Wireless PS5 controller. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹5999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00076\nPrice: ₹5999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 77,
+        "text": "Product ID: 77\n\nProduct Name: Xbox Wireless Controller\n\nDescription:\nXbox Wireless Controller. Bluetooth game controller. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹5499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00077\nPrice: ₹5499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 78,
+        "text": "Product ID: 78\n\nProduct Name: Logitech G29\n\nDescription:\nLogitech G29. Racing wheel and pedals. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹29999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00078\nPrice: ₹29999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 79,
+        "text": "Product ID: 79\n\nProduct Name: Redgear Pro Controller\n\nDescription:\nRedgear Pro Controller. Wireless gamepad. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00079\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 80,
+        "text": "Product ID: 80\n\nProduct Name: Razer Kishi\n\nDescription:\nRazer Kishi. Mobile gaming controller. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹7999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00080\nPrice: ₹7999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 81,
+        "text": "Product ID: 81\n\nProduct Name: HyperX Cloud Stinger\n\nDescription:\nHyperX Cloud Stinger. Gaming headset. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹3999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00081\nPrice: ₹3999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 82,
+        "text": "Product ID: 82\n\nProduct Name: Razer Kraken\n\nDescription:\nRazer Kraken. Wired gaming headset. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹4999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00082\nPrice: ₹4999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 83,
+        "text": "Product ID: 83\n\nProduct Name: Cosmic Byte Nebula\n\nDescription:\nCosmic Byte Nebula. Wireless gamepad. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nGaming Accessories\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00083\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 84,
+        "text": "Product ID: 84\n\nProduct Name: Samsung Crystal 43\n\nDescription:\nSamsung Crystal 43. 43 inch 4K Smart TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹32999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00084\nPrice: ₹32999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 85,
+        "text": "Product ID: 85\n\nProduct Name: LG UR7500 43\n\nDescription:\nLG UR7500 43. 43 inch 4K Smart TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹34999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00085\nPrice: ₹34999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 86,
+        "text": "Product ID: 86\n\nProduct Name: Sony Bravia X74L\n\nDescription:\nSony Bravia X74L. 43 inch 4K Smart TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹45999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00086\nPrice: ₹45999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 87,
+        "text": "Product ID: 87\n\nProduct Name: Xiaomi X Pro 55\n\nDescription:\nXiaomi X Pro 55. 55 inch 4K Smart TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹42999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00087\nPrice: ₹42999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 88,
+        "text": "Product ID: 88\n\nProduct Name: TCL C645 55\n\nDescription:\nTCL C645 55. 55 inch QLED TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹49999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00088\nPrice: ₹49999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 89,
+        "text": "Product ID: 89\n\nProduct Name: Hisense U7K 65\n\nDescription:\nHisense U7K 65. 65 inch 4K Mini LED TV. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nTelevisions\n\nBase Price:\n₹79999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00089\nPrice: ₹79999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 90,
+        "text": "Product ID: 90\n\nProduct Name: Canon EOS 1500D\n\nDescription:\nCanon EOS 1500D. 24MP DSLR camera. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nCameras\n\nBase Price:\n₹44999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00090\nPrice: ₹44999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 91,
+        "text": "Product ID: 91\n\nProduct Name: Canon EOS R50\n\nDescription:\nCanon EOS R50. 24MP mirrorless camera. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nCameras\n\nBase Price:\n₹69999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00091\nPrice: ₹69999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 92,
+        "text": "Product ID: 92\n\nProduct Name: Sony Alpha A6400\n\nDescription:\nSony Alpha A6400. 24MP mirrorless camera. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nCameras\n\nBase Price:\n₹79999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00092\nPrice: ₹79999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 93,
+        "text": "Product ID: 93\n\nProduct Name: Nikon Z50\n\nDescription:\nNikon Z50. 20.9MP mirrorless camera. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nCameras\n\nBase Price:\n₹84999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00093\nPrice: ₹84999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 94,
+        "text": "Product ID: 94\n\nProduct Name: GoPro Hero 12\n\nDescription:\nGoPro Hero 12. 5.3K action camera. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nCameras\n\nBase Price:\n₹39999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00094\nPrice: ₹39999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 95,
+        "text": "Product ID: 95\n\nProduct Name: Philips Air Fryer\n\nDescription:\nPhilips Air Fryer. 4.1 litre air fryer. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHome Appliances\n\nBase Price:\n₹8999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00095\nPrice: ₹8999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 96,
+        "text": "Product ID: 96\n\nProduct Name: LG Microwave 20L\n\nDescription:\nLG Microwave 20L. 20 litre microwave. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHome Appliances\n\nBase Price:\n₹7499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00096\nPrice: ₹7499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 97,
+        "text": "Product ID: 97\n\nProduct Name: Samsung Refrigerator 183L\n\nDescription:\nSamsung Refrigerator 183L. Single door refrigerator. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHome Appliances\n\nBase Price:\n₹17999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00097\nPrice: ₹17999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 98,
+        "text": "Product ID: 98\n\nProduct Name: Dyson V8 Vacuum\n\nDescription:\nDyson V8 Vacuum. Cordless vacuum cleaner. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHome Appliances\n\nBase Price:\n₹29999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00098\nPrice: ₹29999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 99,
+        "text": "Product ID: 99\n\nProduct Name: Kent RO Purifier\n\nDescription:\nKent RO Purifier. Water purifier. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nHome Appliances\n\nBase Price:\n₹15999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00099\nPrice: ₹15999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 100,
+        "text": "Product ID: 100\n\nProduct Name: Logitech K120\n\nDescription:\nLogitech K120. Wired keyboard. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nKeyboards & Mouse\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00100\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 101,
+        "text": "Product ID: 101\n\nProduct Name: Logitech M331\n\nDescription:\nLogitech M331. Wireless silent mouse. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nKeyboards & Mouse\n\nBase Price:\n₹1299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00101\nPrice: ₹1299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 102,
+        "text": "Product ID: 102\n\nProduct Name: Razer DeathAdder Essential\n\nDescription:\nRazer DeathAdder Essential. Gaming mouse. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nKeyboards & Mouse\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00102\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 103,
+        "text": "Product ID: 103\n\nProduct Name: Redragon K552\n\nDescription:\nRedragon K552. Mechanical keyboard. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nKeyboards & Mouse\n\nBase Price:\n₹3499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00103\nPrice: ₹3499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 104,
+        "text": "Product ID: 104\n\nProduct Name: Keychron K2\n\nDescription:\nKeychron K2. Wireless mechanical keyboard. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nKeyboards & Mouse\n\nBase Price:\n₹7999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00104\nPrice: ₹7999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 105,
+        "text": "Product ID: 105\n\nProduct Name: JBL Flip 6\n\nDescription:\nJBL Flip 6. Portable Bluetooth speaker. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSpeakers\n\nBase Price:\n₹11999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00105\nPrice: ₹11999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 106,
+        "text": "Product ID: 106\n\nProduct Name: Sony SRS-XB100\n\nDescription:\nSony SRS-XB100. Compact Bluetooth speaker. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSpeakers\n\nBase Price:\n₹4999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00106\nPrice: ₹4999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 107,
+        "text": "Product ID: 107\n\nProduct Name: Boat Stone 350\n\nDescription:\nBoat Stone 350. Portable wireless speaker. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSpeakers\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00107\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 108,
+        "text": "Product ID: 108\n\nProduct Name: Marshall Emberton II\n\nDescription:\nMarshall Emberton II. Bluetooth speaker. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSpeakers\n\nBase Price:\n₹14999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00108\nPrice: ₹14999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 109,
+        "text": "Product ID: 109\n\nProduct Name: Bose SoundLink Flex\n\nDescription:\nBose SoundLink Flex. Water resistant Bluetooth speaker. Demo catalog product for ShopPilot-AI testing.\n\nCategory:\nSpeakers\n\nBase Price:\n₹15999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-00109\nPrice: ₹15999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 110,
+        "text": "Product ID: 110\n\nProduct Name: Classic Cotton Crew T-Shirt\n\nDescription:\nRegular fit, breathable cotton. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CLASSIC-COTTON-CREW-T-SHIRT\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 111,
+        "text": "Product ID: 111\n\nProduct Name: Everyday Oxford Shirt\n\nDescription:\nLong sleeve, cotton blend. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-OXFORD-SHIRT\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 112,
+        "text": "Product ID: 112\n\nProduct Name: Relaxed Linen Shirt\n\nDescription:\nLightweight linen blend. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-RELAXED-LINEN-SHIRT\nPrice: ₹1899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 113,
+        "text": "Product ID: 113\n\nProduct Name: Essential Polo Shirt\n\nDescription:\nCotton pique, regular fit. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1199.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-ESSENTIAL-POLO-SHIRT\nPrice: ₹1199.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 114,
+        "text": "Product ID: 114\n\nProduct Name: Slim Fit Chino Trousers\n\nDescription:\nStretch cotton twill. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-SLIM-FIT-CHINO-TROUSERS\nPrice: ₹1799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 115,
+        "text": "Product ID: 115\n\nProduct Name: Straight Fit Denim Jeans\n\nDescription:\nMid-rise, durable denim. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2199.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-STRAIGHT-FIT-DENIM-JEANS\nPrice: ₹2199.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 116,
+        "text": "Product ID: 116\n\nProduct Name: Everyday Jogger Pants\n\nDescription:\nSoft fleece, drawstring waist. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1399.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-JOGGER-PANTS\nPrice: ₹1399.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 117,
+        "text": "Product ID: 117\n\nProduct Name: Women’s A-Line Midi Dress\n\nDescription:\nWoven fabric, side pockets. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WOMEN-S-A-LINE-MIDI-DRESS\nPrice: ₹2499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 118,
+        "text": "Product ID: 118\n\nProduct Name: Women’s Cotton Kurta\n\nDescription:\nPrinted cotton, knee length. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1599.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WOMEN-S-COTTON-KURTA\nPrice: ₹1599.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 119,
+        "text": "Product ID: 119\n\nProduct Name: Women’s Straight Trousers\n\nDescription:\nComfort stretch, mid-rise. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1399.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WOMEN-S-STRAIGHT-TROUSERS\nPrice: ₹1399.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 120,
+        "text": "Product ID: 120\n\nProduct Name: Lightweight Hooded Jacket\n\nDescription:\nWater-resistant shell. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LIGHTWEIGHT-HOODED-JACKET\nPrice: ₹2799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 121,
+        "text": "Product ID: 121\n\nProduct Name: Classic Denim Jacket\n\nDescription:\nCotton denim, button front. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CLASSIC-DENIM-JACKET\nPrice: ₹2999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 122,
+        "text": "Product ID: 122\n\nProduct Name: Everyday Running Shorts\n\nDescription:\nQuick-dry fabric, side pockets. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-RUNNING-SHORTS\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 123,
+        "text": "Product ID: 123\n\nProduct Name: Unisex Crew Sweatshirt\n\nDescription:\nBrushed cotton blend. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-UNISEX-CREW-SWEATSHIRT\nPrice: ₹1899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 124,
+        "text": "Product ID: 124\n\nProduct Name: Formal Tapered Trousers\n\nDescription:\nWrinkle-resistant fabric. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-FORMAL-TAPERED-TROUSERS\nPrice: ₹2299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 125,
+        "text": "Product ID: 125\n\nProduct Name: Cotton Graphic T-Shirt\n\nDescription:\nSoft jersey, printed front. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COTTON-GRAPHIC-T-SHIRT\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 126,
+        "text": "Product ID: 126\n\nProduct Name: Women’s Ribbed Top\n\nDescription:\nStretch knit, short sleeve. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WOMEN-S-RIBBED-TOP\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 127,
+        "text": "Product ID: 127\n\nProduct Name: Casual Check Shirt\n\nDescription:\nBrushed cotton, regular fit. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CASUAL-CHECK-SHIRT\nPrice: ₹1699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 128,
+        "text": "Product ID: 128\n\nProduct Name: Everyday Leggings\n\nDescription:\nOpaque stretch fabric. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹1099.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-LEGGINGS\nPrice: ₹1099.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 129,
+        "text": "Product ID: 129\n\nProduct Name: Knit Cardigan\n\nDescription:\nSoft yarn, button front. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nFashion\n\nBase Price:\n₹2399.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-KNIT-CARDIGAN\nPrice: ₹2399.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 130,
+        "text": "Product ID: 130\n\nProduct Name: Cotton Bedsheet Set\n\nDescription:\nDouble bed, 3-piece set. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COTTON-BEDSHEET-SET\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 131,
+        "text": "Product ID: 131\n\nProduct Name: Textured Cushion Cover Set\n\nDescription:\nSet of 2, woven fabric. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-TEXTURED-CUSHION-COVER-SET\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 132,
+        "text": "Product ID: 132\n\nProduct Name: Microfiber Bath Towel Set\n\nDescription:\nSet of 2, quick-dry. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-MICROFIBER-BATH-TOWEL-SET\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 133,
+        "text": "Product ID: 133\n\nProduct Name: Ceramic Dinner Plate Set\n\nDescription:\nSet of 6, glazed ceramic. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CERAMIC-DINNER-PLATE-SET\nPrice: ₹1799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 134,
+        "text": "Product ID: 134\n\nProduct Name: Glass Storage Jar Set\n\nDescription:\nSet of 3, airtight lids. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-GLASS-STORAGE-JAR-SET\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 135,
+        "text": "Product ID: 135\n\nProduct Name: Stainless Steel Water Bottle\n\nDescription:\n750 ml, insulated. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹599.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-STAINLESS-STEEL-WATER-BOTTLE\nPrice: ₹599.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 136,
+        "text": "Product ID: 136\n\nProduct Name: Bamboo Serving Tray\n\nDescription:\nNatural bamboo, side handles. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-BAMBOO-SERVING-TRAY\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 137,
+        "text": "Product ID: 137\n\nProduct Name: Table Lamp with Fabric Shade\n\nDescription:\nWarm light, bedside size. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-TABLE-LAMP-WITH-FABRIC-SHADE\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 138,
+        "text": "Product ID: 138\n\nProduct Name: LED String Lights\n\nDescription:\nWarm white, indoor use. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LED-STRING-LIGHTS\nPrice: ₹499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 139,
+        "text": "Product ID: 139\n\nProduct Name: Cotton Door Mat\n\nDescription:\nAbsorbent, non-slip backing. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹399.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COTTON-DOOR-MAT\nPrice: ₹399.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 140,
+        "text": "Product ID: 140\n\nProduct Name: Laundry Storage Basket\n\nDescription:\nFoldable fabric, 45 litre. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LAUNDRY-STORAGE-BASKET\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 141,
+        "text": "Product ID: 141\n\nProduct Name: Adjustable Laptop Desk\n\nDescription:\nFoldable top, ventilated. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹2499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-ADJUSTABLE-LAPTOP-DESK\nPrice: ₹2499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 142,
+        "text": "Product ID: 142\n\nProduct Name: Wall Clock\n\nDescription:\nQuiet sweep movement, 30 cm. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WALL-CLOCK\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 143,
+        "text": "Product ID: 143\n\nProduct Name: Nonstick Cookware Set\n\nDescription:\n3-piece aluminium set. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹2999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-NONSTICK-COOKWARE-SET\nPrice: ₹2999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 144,
+        "text": "Product ID: 144\n\nProduct Name: Handheld Milk Frother\n\nDescription:\nBattery powered, stainless whisk. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-HANDHELD-MILK-FROTHER\nPrice: ₹499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 145,
+        "text": "Product ID: 145\n\nProduct Name: Reusable Food Container Set\n\nDescription:\nSet of 5, BPA-free. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-REUSABLE-FOOD-CONTAINER-SET\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 146,
+        "text": "Product ID: 146\n\nProduct Name: Decorative Indoor Planter\n\nDescription:\nCeramic pot with drainage hole. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹599.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-DECORATIVE-INDOOR-PLANTER\nPrice: ₹599.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 147,
+        "text": "Product ID: 147\n\nProduct Name: Lightweight Window Curtain Pair\n\nDescription:\nRoom darkening, 2 panels. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LIGHTWEIGHT-WINDOW-CURTAIN-PAIR\nPrice: ₹1299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 148,
+        "text": "Product ID: 148\n\nProduct Name: Memory Foam Pillow\n\nDescription:\nContoured support, washable cover. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1199.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-MEMORY-FOAM-PILLOW\nPrice: ₹1199.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 149,
+        "text": "Product ID: 149\n\nProduct Name: Compact Shoe Rack\n\nDescription:\nFour tier, powder-coated frame. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nHome & Living\n\nBase Price:\n₹1899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COMPACT-SHOE-RACK\nPrice: ₹1899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 150,
+        "text": "Product ID: 150\n\nProduct Name: Everyday Laptop Backpack\n\nDescription:\n20 litre, padded laptop sleeve. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹1799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-LAPTOP-BACKPACK\nPrice: ₹1799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 151,
+        "text": "Product ID: 151\n\nProduct Name: Compact Crossbody Bag\n\nDescription:\nAdjustable strap, zip closure. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹1299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COMPACT-CROSSBODY-BAG\nPrice: ₹1299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 152,
+        "text": "Product ID: 152\n\nProduct Name: Classic Bifold Wallet\n\nDescription:\nMultiple card slots. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CLASSIC-BIFOLD-WALLET\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 153,
+        "text": "Product ID: 153\n\nProduct Name: Polarized Sunglasses\n\nDescription:\nUV400 protection. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-POLARIZED-SUNGLASSES\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 154,
+        "text": "Product ID: 154\n\nProduct Name: Reversible Casual Belt\n\nDescription:\nAdjustable fit, metal buckle. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-REVERSIBLE-CASUAL-BELT\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 155,
+        "text": "Product ID: 155\n\nProduct Name: Stainless Steel Analog Watch\n\nDescription:\nQuartz movement, water resistant. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹2499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-STAINLESS-STEEL-ANALOG-WATCH\nPrice: ₹2499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 156,
+        "text": "Product ID: 156\n\nProduct Name: Minimal Pendant Necklace\n\nDescription:\nStainless steel, adjustable chain. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-MINIMAL-PENDANT-NECKLACE\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 157,
+        "text": "Product ID: 157\n\nProduct Name: Everyday Hoop Earrings\n\nDescription:\nPair, lightweight alloy. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹599.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EVERYDAY-HOOP-EARRINGS\nPrice: ₹599.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 158,
+        "text": "Product ID: 158\n\nProduct Name: Soft Knit Winter Scarf\n\nDescription:\nWarm acrylic knit. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-SOFT-KNIT-WINTER-SCARF\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 159,
+        "text": "Product ID: 159\n\nProduct Name: Compact Travel Umbrella\n\nDescription:\nWind-resistant folding frame. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-COMPACT-TRAVEL-UMBRELLA\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 160,
+        "text": "Product ID: 160\n\nProduct Name: Canvas Tote Bag\n\nDescription:\nReusable cotton canvas. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CANVAS-TOTE-BAG\nPrice: ₹499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 161,
+        "text": "Product ID: 161\n\nProduct Name: Classic Baseball Cap\n\nDescription:\nAdjustable back strap. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CLASSIC-BASEBALL-CAP\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 162,
+        "text": "Product ID: 162\n\nProduct Name: Card Holder Wallet\n\nDescription:\nSlim profile, six card slots. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CARD-HOLDER-WALLET\nPrice: ₹499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 163,
+        "text": "Product ID: 163\n\nProduct Name: Leatherette Laptop Sleeve\n\nDescription:\nFits laptops up to 14 inches. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹1199.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LEATHERETTE-LAPTOP-SLEEVE\nPrice: ₹1199.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 164,
+        "text": "Product ID: 164\n\nProduct Name: Travel Organizer Pouch Set\n\nDescription:\nSet of 3 zip pouches. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nAccessories\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-TRAVEL-ORGANIZER-POUCH-SET\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 165,
+        "text": "Product ID: 165\n\nProduct Name: Wired Mechanical Gaming Keyboard\n\nDescription:\nTenkeyless layout, RGB lighting. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹3499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WIRED-MECHANICAL-GAMING-KEYBOARD\nPrice: ₹3499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 166,
+        "text": "Product ID: 166\n\nProduct Name: Wireless Gaming Mouse\n\nDescription:\nAdjustable DPI, six buttons. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹2499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WIRELESS-GAMING-MOUSE\nPrice: ₹2499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 167,
+        "text": "Product ID: 167\n\nProduct Name: Over-Ear Gaming Headset\n\nDescription:\nNoise-isolating mic, stereo sound. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹2999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-OVER-EAR-GAMING-HEADSET\nPrice: ₹2999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 168,
+        "text": "Product ID: 168\n\nProduct Name: Large Gaming Mouse Pad\n\nDescription:\nNon-slip base, stitched edges. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹799.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LARGE-GAMING-MOUSE-PAD\nPrice: ₹799.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 169,
+        "text": "Product ID: 169\n\nProduct Name: USB Gaming Microphone\n\nDescription:\nPlug-and-play, desktop stand. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-USB-GAMING-MICROPHONE\nPrice: ₹1999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 170,
+        "text": "Product ID: 170\n\nProduct Name: Laptop Cooling Stand\n\nDescription:\nDual fans, adjustable height. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1499.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-LAPTOP-COOLING-STAND\nPrice: ₹1499.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 171,
+        "text": "Product ID: 171\n\nProduct Name: RGB Gaming Desk Light\n\nDescription:\nUSB powered, adjustable brightness. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-RGB-GAMING-DESK-LIGHT\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 172,
+        "text": "Product ID: 172\n\nProduct Name: Controller Charging Dock\n\nDescription:\nDual controller charging. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-CONTROLLER-CHARGING-DOCK\nPrice: ₹1299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 173,
+        "text": "Product ID: 173\n\nProduct Name: Gaming Chair Cushion\n\nDescription:\nMemory foam seat support. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1199.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-GAMING-CHAIR-CUSHION\nPrice: ₹1199.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 174,
+        "text": "Product ID: 174\n\nProduct Name: USB-C Game Capture Card\n\nDescription:\n1080p input, USB connection. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹3999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-USB-C-GAME-CAPTURE-CARD\nPrice: ₹3999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 175,
+        "text": "Product ID: 175\n\nProduct Name: Wired USB Game Controller\n\nDescription:\nDual vibration, PC compatible. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1599.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-WIRED-USB-GAME-CONTROLLER\nPrice: ₹1599.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 176,
+        "text": "Product ID: 176\n\nProduct Name: Gaming Headset Stand\n\nDescription:\nWeighted base, cable holder. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹699.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-GAMING-HEADSET-STAND\nPrice: ₹699.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 177,
+        "text": "Product ID: 177\n\nProduct Name: Portable Console Carry Case\n\nDescription:\nPadded interior, accessory pocket. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹999.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-PORTABLE-CONSOLE-CARRY-CASE\nPrice: ₹999.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 178,
+        "text": "Product ID: 178\n\nProduct Name: Ethernet Gaming Adapter\n\nDescription:\nGigabit network connection. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹1299.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-ETHERNET-GAMING-ADAPTER\nPrice: ₹1299.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
+    },
+    {
+        "product_id": 179,
+        "text": "Product ID: 179\n\nProduct Name: Extended Desk Mat\n\nDescription:\nWater-resistant, stitched edge. Demo catalogue item for ShopPilot-AI.\n\nCategory:\nGaming\n\nBase Price:\n₹899.0\n\nVariants:\n\nVariant Name: Default\nSKU: SP-DEMO-EXTENDED-DESK-MAT\nPrice: ₹899.0\n\n\nThis product is available in the ShopPilot-AI e-commerce catalog."
     }
 ]

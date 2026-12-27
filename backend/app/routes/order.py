@@ -1,7 +1,8 @@
+
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends, HTTPException
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, joinedload
 
 from backend.app.database import get_db
 
@@ -15,8 +16,8 @@ from backend.app.models.user import User
 from backend.app.models.coupon import Coupon
 
 from backend.app.schemas.order import (
+    CheckoutRequest,
     OrderResponse,
-    OrderItemResponse,
     OrderStatusUpdate
 )
 
@@ -33,7 +34,7 @@ router = APIRouter(
 
 
 # =========================================================
-# CHECKOUT - LOGGED IN USER
+# CHECKOUT
 # =========================================================
 
 @router.post(
@@ -42,378 +43,268 @@ router = APIRouter(
 )
 def checkout(
     cart_id: int,
-    coupon_code: str | None = None,
+    checkout_data: CheckoutRequest,
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db)
 ):
 
-    # =====================================================
-    # FIND CART
-    # =====================================================
+    try:
+        # Online payment is not enabled until gateway integration.
+        if checkout_data.payment_method != "cod":
+            raise HTTPException(
+                status_code=400,
+                detail="Online payment is not available yet. Please select COD."
+            )
 
-    cart = db.query(Cart).filter(
-        Cart.id == cart_id
-    ).first()
-
-    if not cart:
-        raise HTTPException(
-            status_code=404,
-            detail="Cart not found"
-        )
-
-    # =====================================================
-    # CHECK CART OWNERSHIP
-    # =====================================================
-
-    if str(cart.customer_id) != str(current_user.id):
-        raise HTTPException(
-            status_code=403,
-            detail="You can only checkout your own cart"
-        )
-
-    # =====================================================
-    # CHECK CART STATUS
-    # =====================================================
-
-    if cart.status != "active":
-        raise HTTPException(
-            status_code=400,
-            detail="Cart is not active"
-        )
-
-    # =====================================================
-    # GET CART ITEMS
-    # =====================================================
-
-    cart_items = db.query(CartItem).filter(
-        CartItem.cart_id == cart_id
-    ).all()
-
-    if not cart_items:
-        raise HTTPException(
-            status_code=400,
-            detail="Cart is empty"
-        )
-
-    # =====================================================
-    # CALCULATE SUBTOTAL
-    # =====================================================
-
-    subtotal = 0.0
-
-    for cart_item in cart_items:
-
-        variant = db.query(ProductVariant).filter(
-            ProductVariant.id == cart_item.product_variant_id
+        # Find cart
+        cart = db.query(Cart).filter(
+            Cart.id == cart_id
         ).first()
 
-        if not variant:
+        if not cart:
             raise HTTPException(
                 status_code=404,
-                detail="Product variant not found"
+                detail="Cart not found"
             )
 
-        inventory = db.query(Inventory).filter(
-            Inventory.product_variant_id == variant.id
-        ).first()
-
-        if not inventory:
+        # Ownership
+        if str(cart.customer_id) != str(current_user.id):
             raise HTTPException(
-                status_code=404,
-                detail="Inventory not found"
+                status_code=403,
+                detail="You can only checkout your own cart"
             )
 
-        price = float(variant.price)
-
-        total_price = price * cart_item.quantity
-
-        subtotal += total_price
-
-    subtotal = round(subtotal, 2)
-
-    # =====================================================
-    # COUPON VALIDATION
-    # =====================================================
-
-    discount_amount = 0.0
-    applied_coupon = None
-
-    if coupon_code:
-
-        code = coupon_code.strip().upper()
-
-        # -------------------------------------------------
-        # FIND COUPON
-        # -------------------------------------------------
-
-        applied_coupon = db.query(Coupon).filter(
-            Coupon.code == code
-        ).first()
-
-        if not applied_coupon:
-            raise HTTPException(
-                status_code=404,
-                detail="Invalid coupon code"
-            )
-
-        # -------------------------------------------------
-        # ACTIVE CHECK
-        # -------------------------------------------------
-
-        if not applied_coupon.is_active:
+        # Cart status
+        if cart.status != "active":
             raise HTTPException(
                 status_code=400,
-                detail="Coupon is inactive"
+                detail="Cart is not active"
             )
 
-        # -------------------------------------------------
-        # EXPIRY CHECK
-        # -------------------------------------------------
+        # Cart items
+        cart_items = db.query(CartItem).filter(
+            CartItem.cart_id == cart_id
+        ).all()
 
-        expiry_date = applied_coupon.expiry_date
-
-        if expiry_date.tzinfo is None:
-            expiry_date = expiry_date.replace(
-                tzinfo=timezone.utc
-            )
-
-        if expiry_date <= datetime.now(timezone.utc):
+        if not cart_items:
             raise HTTPException(
                 status_code=400,
-                detail="Coupon has expired"
+                detail="Cart is empty"
             )
 
-        # -------------------------------------------------
-        # USAGE LIMIT CHECK
-        # -------------------------------------------------
+        # Calculate subtotal and validate inventory
+        subtotal = 0.0
+        item_details = []
 
-        if (
-            applied_coupon.usage_limit is not None
-            and applied_coupon.used_count >= applied_coupon.usage_limit
-        ):
-            raise HTTPException(
-                status_code=400,
-                detail="Coupon usage limit has been reached"
-            )
+        for cart_item in cart_items:
 
-        # -------------------------------------------------
-        # MINIMUM CART VALUE CHECK
-        # -------------------------------------------------
+            variant = db.query(ProductVariant).filter(
+                ProductVariant.id == cart_item.product_variant_id
+            ).first()
 
-        if subtotal < applied_coupon.min_cart_value:
-            raise HTTPException(
-                status_code=400,
-                detail=(
-                    f"Minimum cart value of "
-                    f"{applied_coupon.min_cart_value} required"
-                )
-            )
-
-        # -------------------------------------------------
-        # CALCULATE DISCOUNT
-        # -------------------------------------------------
-
-        if applied_coupon.discount_type == "percentage":
-
-            discount_amount = (
-                subtotal *
-                applied_coupon.discount_value
-            ) / 100
-
-            # Maximum discount cap
-            if applied_coupon.max_discount is not None:
-
-                discount_amount = min(
-                    discount_amount,
-                    applied_coupon.max_discount
+            if not variant:
+                raise HTTPException(
+                    status_code=404,
+                    detail="Product variant not found"
                 )
 
-        elif applied_coupon.discount_type == "fixed":
+            inventory = db.query(Inventory).filter(
+                Inventory.product_variant_id == variant.id
+            ).first()
 
-            discount_amount = (
-                applied_coupon.discount_value
+            if not inventory:
+                raise HTTPException(
+                    status_code=404,
+                    detail="Inventory not found"
+                )
+
+            if inventory.reserved_stock < cart_item.quantity:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Reserved inventory is insufficient"
+                )
+
+            price = float(variant.price)
+            total_price = round(price * cart_item.quantity, 2)
+
+            subtotal += total_price
+
+            item_details.append({
+                "variant_id": variant.id,
+                "quantity": cart_item.quantity,
+                "price": price,
+                "total_price": total_price,
+                "inventory": inventory
+            })
+
+        subtotal = round(subtotal, 2)
+
+        # Coupon validation
+        discount_amount = 0.0
+        applied_coupon = None
+
+        if checkout_data.coupon_code:
+
+            code = checkout_data.coupon_code.strip().upper()
+
+            applied_coupon = db.query(Coupon).filter(
+                Coupon.code == code
+            ).first()
+
+            if not applied_coupon:
+                raise HTTPException(
+                    status_code=404,
+                    detail="Invalid coupon code"
+                )
+
+            if not applied_coupon.is_active:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Coupon is inactive"
+                )
+
+            expiry_date = applied_coupon.expiry_date
+
+            if expiry_date.tzinfo is None:
+                expiry_date = expiry_date.replace(
+                    tzinfo=timezone.utc
+                )
+
+            if expiry_date <= datetime.now(timezone.utc):
+                raise HTTPException(
+                    status_code=400,
+                    detail="Coupon has expired"
+                )
+
+            if (
+                applied_coupon.usage_limit is not None
+                and applied_coupon.used_count >= applied_coupon.usage_limit
+            ):
+                raise HTTPException(
+                    status_code=400,
+                    detail="Coupon usage limit has been reached"
+                )
+
+            if subtotal < applied_coupon.min_cart_value:
+                raise HTTPException(
+                    status_code=400,
+                    detail=(
+                        f"Minimum cart value of "
+                        f"{applied_coupon.min_cart_value} required"
+                    )
+                )
+
+            if applied_coupon.discount_type == "percentage":
+
+                discount_amount = (
+                    subtotal * applied_coupon.discount_value
+                ) / 100
+
+                if applied_coupon.max_discount is not None:
+                    discount_amount = min(
+                        discount_amount,
+                        applied_coupon.max_discount
+                    )
+
+            elif applied_coupon.discount_type == "fixed":
+
+                discount_amount = applied_coupon.discount_value
+
+            else:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Invalid coupon discount type"
+                )
+
+            discount_amount = round(
+                min(discount_amount, subtotal),
+                2
             )
 
-        else:
-
-            raise HTTPException(
-                status_code=400,
-                detail="Invalid coupon discount type"
-            )
-
-        # -------------------------------------------------
-        # DISCOUNT CANNOT EXCEED SUBTOTAL
-        # -------------------------------------------------
-
-        discount_amount = min(
-            discount_amount,
-            subtotal
-        )
-
-        discount_amount = round(
-            discount_amount,
+        total_amount = round(
+            subtotal - discount_amount,
             2
         )
 
-    # =====================================================
-    # FINAL AMOUNT
-    # =====================================================
+        # Create order
+        order = Order(
+            cart_id=cart.id,
+            customer_id=str(current_user.id),
 
-    total_amount = round(
-        subtotal - discount_amount,
-        2
-    )
+            subtotal=subtotal,
+            discount_amount=discount_amount,
 
-    # =====================================================
-    # CREATE ORDER
-    # =====================================================
+            coupon_code=(
+                applied_coupon.code
+                if applied_coupon else None
+            ),
 
-    order = Order(
-        cart_id=cart.id,
-        customer_id=cart.customer_id,
+            total_amount=total_amount,
 
-        subtotal=subtotal,
+            # Shipping address snapshot
+            full_name=checkout_data.full_name.strip(),
+            phone=checkout_data.phone.strip(),
+            address_line=checkout_data.address_line.strip(),
+            city=checkout_data.city.strip(),
+            state=checkout_data.state.strip(),
+            postal_code=checkout_data.postal_code.strip(),
+            country=checkout_data.country.strip(),
 
-        discount_amount=discount_amount,
+            # Payment
+            payment_method="cod",
+            payment_status="pending",
+            payment_reference=None,
 
-        coupon_code=(
-            applied_coupon.code
-            if applied_coupon
-            else None
-        ),
+            status="confirmed"
+        )
 
-        total_amount=total_amount,
+        db.add(order)
+        db.flush()
 
-        status="confirmed"
-    )
+        # Create order items and release reserved stock
+        for item in item_details:
 
-    db.add(order)
+            order_item = OrderItem(
+                order_id=order.id,
+                product_variant_id=item["variant_id"],
+                quantity=item["quantity"],
+                price=item["price"],
+                total_price=item["total_price"]
+            )
 
-    db.flush()
+            db.add(order_item)
 
-    # =====================================================
-    # CREATE ORDER ITEMS
-    # =====================================================
+            item["inventory"].reserved_stock -= item["quantity"]
 
-    order_items_response = []
+        # Increment coupon usage
+        if applied_coupon:
+            applied_coupon.used_count += 1
 
-    for cart_item in cart_items:
+        # Mark cart as checked out
+        cart.status = "checked_out"
 
-        variant = db.query(ProductVariant).filter(
-            ProductVariant.id == cart_item.product_variant_id
+        db.commit()
+        db.refresh(order)
+
+        # Load actual database order item IDs
+        order = db.query(Order).options(
+            joinedload(Order.items)
+        ).filter(
+            Order.id == order.id
         ).first()
 
-        if not variant:
-            raise HTTPException(
-                status_code=404,
-                detail="Product variant not found"
-            )
+        return order
 
-        inventory = db.query(Inventory).filter(
-            Inventory.product_variant_id == variant.id
-        ).first()
+    except HTTPException:
+        db.rollback()
+        raise
 
-        if not inventory:
-            raise HTTPException(
-                status_code=404,
-                detail="Inventory not found"
-            )
-
-        price = float(variant.price)
-
-        total_price = (
-            price *
-            cart_item.quantity
+    except Exception:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail="Checkout failed. Please try again."
         )
-
-        # -------------------------------------------------
-        # ORDER ITEM
-        # -------------------------------------------------
-
-        order_item = OrderItem(
-            order_id=order.id,
-            product_variant_id=variant.id,
-            quantity=cart_item.quantity,
-            price=price,
-            total_price=total_price
-        )
-
-        db.add(order_item)
-
-        # -------------------------------------------------
-        # RELEASE RESERVED STOCK
-        # -------------------------------------------------
-
-        inventory.reserved_stock -= (
-            cart_item.quantity
-        )
-
-        if inventory.reserved_stock < 0:
-            inventory.reserved_stock = 0
-
-        order_items_response.append(
-            OrderItemResponse(
-                id=0,
-                product_variant_id=variant.id,
-                quantity=cart_item.quantity,
-                price=price,
-                total_price=total_price
-            )
-        )
-
-    # =====================================================
-    # INCREMENT COUPON USAGE
-    # =====================================================
-
-    if applied_coupon:
-
-        applied_coupon.used_count += 1
-
-    # =====================================================
-    # MARK CART AS CHECKED OUT
-    # =====================================================
-
-    cart.status = "checked_out"
-
-    # =====================================================
-    # COMMIT TRANSACTION
-    # =====================================================
-
-    db.commit()
-
-    db.refresh(order)
-
-    # =====================================================
-    # ASSIGN RESPONSE ITEM IDS
-    # =====================================================
-
-    for index, order_item in enumerate(
-        order_items_response,
-        start=1
-    ):
-        order_item.id = index
-
-    # =====================================================
-    # RETURN ORDER
-    # =====================================================
-
-    return OrderResponse(
-        id=order.id,
-        cart_id=order.cart_id,
-        customer_id=order.customer_id,
-
-        subtotal=order.subtotal,
-
-        discount_amount=order.discount_amount,
-
-        coupon_code=order.coupon_code,
-
-        total_amount=order.total_amount,
-
-        status=order.status,
-
-        items=order_items_response
-    )
 
 
 # =========================================================
@@ -430,7 +321,9 @@ def get_order(
     db: Session = Depends(get_db)
 ):
 
-    order = db.query(Order).filter(
+    order = db.query(Order).options(
+        joinedload(Order.items)
+    ).filter(
         Order.id == order_id
     ).first()
 
@@ -440,7 +333,6 @@ def get_order(
             detail="Order not found"
         )
 
-    # Customer can only access own order
     if (
         current_user.role != "admin"
         and str(order.customer_id) != str(current_user.id)
@@ -450,41 +342,7 @@ def get_order(
             detail="You can only access your own order"
         )
 
-    order_items = db.query(OrderItem).filter(
-        OrderItem.order_id == order_id
-    ).all()
-
-    items = []
-
-    for item in order_items:
-
-        items.append(
-            OrderItemResponse(
-                id=item.id,
-                product_variant_id=item.product_variant_id,
-                quantity=item.quantity,
-                price=item.price,
-                total_price=item.total_price
-            )
-        )
-
-    return OrderResponse(
-        id=order.id,
-        cart_id=order.cart_id,
-        customer_id=order.customer_id,
-
-        subtotal=order.subtotal,
-
-        discount_amount=order.discount_amount,
-
-        coupon_code=order.coupon_code,
-
-        total_amount=order.total_amount,
-
-        status=order.status,
-
-        items=items
-    )
+    return order
 
 
 # =========================================================
@@ -500,61 +358,18 @@ def get_all_orders(
     db: Session = Depends(get_db)
 ):
 
-    # Admin can see all orders
-    if current_user.role == "admin":
+    query = db.query(Order).options(
+        joinedload(Order.items)
+    )
 
-        orders = db.query(Order).all()
-
-    # Customer can see only own orders
-    else:
-
-        orders = db.query(Order).filter(
+    if current_user.role != "admin":
+        query = query.filter(
             Order.customer_id == str(current_user.id)
-        ).all()
-
-    result = []
-
-    for order in orders:
-
-        order_items = db.query(OrderItem).filter(
-            OrderItem.order_id == order.id
-        ).all()
-
-        items = []
-
-        for item in order_items:
-
-            items.append(
-                OrderItemResponse(
-                    id=item.id,
-                    product_variant_id=item.product_variant_id,
-                    quantity=item.quantity,
-                    price=item.price,
-                    total_price=item.total_price
-                )
-            )
-
-        result.append(
-            OrderResponse(
-                id=order.id,
-                cart_id=order.cart_id,
-                customer_id=order.customer_id,
-
-                subtotal=order.subtotal,
-
-                discount_amount=order.discount_amount,
-
-                coupon_code=order.coupon_code,
-
-                total_amount=order.total_amount,
-
-                status=order.status,
-
-                items=items
-            )
         )
 
-    return result
+    return query.order_by(
+        Order.id.desc()
+    ).all()
 
 
 # =========================================================
@@ -580,171 +395,80 @@ def update_order_status(
         "cancelled"
     ]
 
-    # =====================================================
-    # VALID STATUS
-    # =====================================================
-
     if status_data.status not in valid_statuses:
-
         raise HTTPException(
             status_code=400,
             detail="Invalid order status"
         )
-
-    # =====================================================
-    # FIND ORDER
-    # =====================================================
 
     order = db.query(Order).filter(
         Order.id == order_id
     ).first()
 
     if not order:
-
         raise HTTPException(
             status_code=404,
             detail="Order not found"
         )
 
-    # =====================================================
-    # ALLOWED TRANSITIONS
-    # =====================================================
-
     allowed_transitions = {
-
-        "confirmed": [
-            "processing",
-            "cancelled"
-        ],
-
-        "processing": [
-            "shipped",
-            "cancelled"
-        ],
-
-        "shipped": [
-            "delivered"
-        ],
-
+        "confirmed": ["processing", "cancelled"],
+        "processing": ["shipped", "cancelled"],
+        "shipped": ["delivered"],
         "delivered": [],
-
         "cancelled": []
     }
 
-    # =====================================================
-    # PREVENT INVALID UPDATES
-    # =====================================================
-
-    if order.status == "cancelled":
-
-        raise HTTPException(
-            status_code=400,
-            detail="Cancelled order cannot be updated"
-        )
-
-    if order.status == "delivered":
-
-        raise HTTPException(
-            status_code=400,
-            detail="Delivered order cannot be updated"
-        )
-
     if status_data.status not in allowed_transitions.get(
-        order.status,
-        []
+        order.status, []
     ):
-
         raise HTTPException(
             status_code=400,
             detail=(
                 f"Cannot change order status from "
-                f"{order.status} to "
-                f"{status_data.status}"
+                f"{order.status} to {status_data.status}"
             )
         )
 
-    # =====================================================
-    # CANCEL ORDER
-    # =====================================================
+    try:
+        if status_data.status == "cancelled":
 
-    if status_data.status == "cancelled":
+            order_items = db.query(OrderItem).filter(
+                OrderItem.order_id == order.id
+            ).all()
 
-        order_items = db.query(OrderItem).filter(
-            OrderItem.order_id == order.id
-        ).all()
+            for item in order_items:
 
-        for item in order_items:
+                inventory = db.query(Inventory).filter(
+                    Inventory.product_variant_id == item.product_variant_id
+                ).first()
 
-            inventory = db.query(Inventory).filter(
-                Inventory.product_variant_id ==
-                item.product_variant_id
-            ).first()
+                if not inventory:
+                    raise HTTPException(
+                        status_code=404,
+                        detail="Inventory not found"
+                    )
 
-            if not inventory:
-
-                raise HTTPException(
-                    status_code=404,
-                    detail="Inventory not found"
-                )
-
-            inventory.available_stock += (
-                item.quantity
-            )
-
-        order.status = "cancelled"
-
-    else:
+                inventory.available_stock += item.quantity
 
         order.status = status_data.status
 
-    # =====================================================
-    # SAVE
-    # =====================================================
+        db.commit()
+        db.refresh(order)
 
-    db.commit()
+        return db.query(Order).options(
+            joinedload(Order.items)
+        ).filter(
+            Order.id == order.id
+        ).first()
 
-    db.refresh(order)
+    except HTTPException:
+        db.rollback()
+        raise
 
-    # =====================================================
-    # GET ORDER ITEMS
-    # =====================================================
-
-    order_items = db.query(OrderItem).filter(
-        OrderItem.order_id == order.id
-    ).all()
-
-    items = []
-
-    for item in order_items:
-
-        items.append(
-            OrderItemResponse(
-                id=item.id,
-                product_variant_id=item.product_variant_id,
-                quantity=item.quantity,
-                price=item.price,
-                total_price=item.total_price
-            )
+    except Exception:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail="Could not update order status"
         )
-
-    # =====================================================
-    # RESPONSE
-    # =====================================================
-
-    return OrderResponse(
-        id=order.id,
-        cart_id=order.cart_id,
-        customer_id=order.customer_id,
-
-        subtotal=order.subtotal,
-
-        discount_amount=order.discount_amount,
-
-        coupon_code=order.coupon_code,
-
-        total_amount=order.total_amount,
-
-        status=order.status,
-
-        items=items
-    )

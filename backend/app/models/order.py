@@ -1,6 +1,8 @@
+
 from sqlalchemy import Column, Integer, String, Float
-from backend.app.database import Base
 from sqlalchemy.orm import relationship
+
+from backend.app.database import Base
 
 
 class Order(Base):
@@ -8,47 +10,30 @@ class Order(Base):
 
     id = Column(Integer, primary_key=True, index=True)
 
-    cart_id = Column(
-        Integer,
-        unique=True,
-        nullable=False
-    )
+    cart_id = Column(Integer, unique=True, nullable=False)
+    customer_id = Column(String, nullable=False)
 
-    customer_id = Column(
-        String,
-        nullable=False
-    )
+    # Order amount
+    subtotal = Column(Float, nullable=False, default=0)
+    discount_amount = Column(Float, nullable=False, default=0)
+    coupon_code = Column(String, nullable=True)
+    total_amount = Column(Float, nullable=False)
 
-    # Original cart amount before discount
-    subtotal = Column(
-        Float,
-        nullable=False,
-        default=0
-    )
+    # Shipping address snapshot
+    full_name = Column(String, nullable=False)
+    phone = Column(String, nullable=False)
+    address_line = Column(String, nullable=False)
+    city = Column(String, nullable=False)
+    state = Column(String, nullable=False)
+    postal_code = Column(String, nullable=False)
+    country = Column(String, nullable=False, default="India")
 
-    # Coupon discount
-    discount_amount = Column(
-        Float,
-        nullable=False,
-        default=0
-    )
+    # Payment details
+    payment_method = Column(String, nullable=False, default="cod")
+    payment_status = Column(String, nullable=False, default="pending")
+    payment_reference = Column(String, nullable=True)
 
-    # Coupon code used for this order
-    coupon_code = Column(
-        String,
-        nullable=True
-    )
-
-    # Final amount after discount
-    total_amount = Column(
-        Float,
-        nullable=False
-    )
-
-    status = Column(
-        String,
-        default="confirmed"
-    )
+    status = Column(String, default="confirmed", nullable=False)
 
     items = relationship(
         "OrderItem",

@@ -1,6 +1,7 @@
+
 from sqlalchemy import String, Float, ForeignKey
-from sqlalchemy.orm import Mapped, mapped_column
-from sqlalchemy.orm import relationship
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
 from backend.app.database import Base
 
 
@@ -27,16 +28,23 @@ class Product(Base):
         nullable=False
     )
 
+    image_url: Mapped[str | None] = mapped_column(
+        String(1000),
+        nullable=True
+    )
+
     category_id: Mapped[int] = mapped_column(
         ForeignKey("categories.id"),
         nullable=False
     )
+
     variants = relationship(
-    "ProductVariant",
-    back_populates="product",
-    cascade="all, delete-orphan"
-)
+        "ProductVariant",
+        back_populates="product",
+        cascade="all, delete-orphan"
+    )
+
     category = relationship(
-    "Category",
-    back_populates="products"
-)
+        "Category",
+        back_populates="products"
+    )

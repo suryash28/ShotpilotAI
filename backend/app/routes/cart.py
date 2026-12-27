@@ -183,8 +183,11 @@ def get_cart_details(
         items.append(
             CartItemDetail(
                 cart_item_id=cart_item.id,
+                product_id=product.id,
                 product_variant_id=variant.id,
                 product_name=product.name,
+                category=product.category.name if product.category else None,
+                image_url=product.image_url,
                 variant_name=variant.variant_name,
                 sku=variant.sku,
                 price=float(variant.price),

@@ -1,0 +1,96 @@
+[
+  {
+    "id": 13,
+    "name": "Acer Aspire 3",
+    "candidates": []
+  },
+  {
+    "id": 14,
+    "name": "HP 15s",
+    "candidates": [
+      {
+        "title": "Cinco De Mayo 2025 HPS-15",
+        "image_url": "https://live.staticflickr.com/65535/54499988691_3701e9144d_b.jpg",
+        "source": "https://www.flickr.com/photos/201183291@N06/54499988691",
+        "license": "pdm",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "title": "hp-15-db0071nr-laptop-156-screen-amd-a9-4gb-memory-1tb-hard-drive",
+        "image_url": "https://live.staticflickr.com/65535/51520892302_39ee492325.jpg",
+        "source": "https://www.flickr.com/photos/193976308@N05/51520892302",
+        "license": "by-nd",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/"
+      },
+      {
+        "title": "Hp (15 of 122)",
+        "image_url": "https://live.staticflickr.com/65535/54102556680_fd5c35b4ed_b.jpg",
+        "source": "https://www.flickr.com/photos/61131792@N05/54102556680",
+        "license": "by-nd",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/"
+      },
+      {
+        "title": "Hp (15 of 248)",
+        "image_url": "https://live.staticflickr.com/65535/53587031878_53ba8caccb_b.jpg",
+        "source": "https://www.flickr.com/photos/78460760@N02/53587031878",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "title": "Aries 15 HP Torpedo",
+        "image_url": "https://live.staticflickr.com/65535/52442586419_416d17d2cb_b.jpg",
+        "source": "https://www.flickr.com/photos/31411679@N08/52442586419",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Dell Inspiron 15",
+    "candidates": [
+      {
+        "title": "dell-inspiron-5510-review-mayxaugiacao",
+        "image_url": "https://live.staticflickr.com/65535/51380415240_eff03413d0.jpg",
+        "source": "https://www.flickr.com/photos/192993523@N05/51380415240",
+        "license": "pdm",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Lenovo IdeaPad Slim 3",
+    "candidates": []
+  },
+  {
+    "id": 17,
+    "name": "ASUS VivoBook 16",
+    "candidates": []
+  },
+  {
+    "id": 18,
+    "name": "HP Pavilion Plus",
+    "candidates": []
+  },
+  {
+    "id": 19,
+    "name": "Dell Vostro 3520",
+    "candidates": []
+  },
+  {
+    "id": 20,
+    "name": "Lenovo ThinkBook 14",
+    "candidates": []
+  },
+  {
+    "id": 21,
+    "name": "ASUS TUF Gaming F15",
+    "candidates": []
+  },
+  {
+    "id": 22,
+    "name": "Acer Nitro V",
+    "candidates": []
+  }
+]

@@ -1,3 +1,4 @@
+
 import math
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -11,7 +12,7 @@ from backend.app.models.review import Review
 from backend.app.schemas.product import (
     ProductCreate,
     ProductResponse,
-    ProductListResponse
+    ProductListResponse,
 )
 from backend.app.core.security import require_admin
 
@@ -22,12 +23,21 @@ router = APIRouter(
 )
 
 
+# =========================================
+# BUILD PRODUCT RESPONSE
+# =========================================
+
 def build_product_response(product: Product, db: Session):
-    average_rating = db.query(func.avg(Review.rating)).filter(
+
+    average_rating = db.query(
+        func.avg(Review.rating)
+    ).filter(
         Review.product_id == product.id
     ).scalar()
 
-    review_count = db.query(func.count(Review.id)).filter(
+    review_count = db.query(
+        func.count(Review.id)
+    ).filter(
         Review.product_id == product.id
     ).scalar()
 
@@ -37,19 +47,20 @@ def build_product_response(product: Product, db: Session):
         description=product.description,
         price=product.price,
         category_id=product.category_id,
+        image_url=product.image_url,
         average_rating=round(float(average_rating), 2)
-        if average_rating
-        else 0.0,
+        if average_rating else 0.0,
         review_count=review_count or 0
     )
 
 
-# =========================
+# =========================================
 # GET ALL PRODUCTS
-# =========================
+# =========================================
 
 @router.get("/", response_model=ProductListResponse)
 def get_products(
+
     search: str | None = Query(
         default=None,
         description="Search by product name or description"
@@ -103,10 +114,10 @@ def get_products(
     ),
 
     db: Session = Depends(get_db)
+
 ):
-    # =========================
+
     # VALIDATION
-    # =========================
 
     if min_price is not None and max_price is not None:
         if min_price > max_price:
@@ -129,15 +140,11 @@ def get_products(
             detail="sort_order must be asc or desc"
         )
 
-    # =========================
     # BASE QUERY
-    # =========================
 
     query = db.query(Product)
 
-    # =========================
     # SEARCH
-    # =========================
 
     if search:
         search_term = f"%{search.strip()}%"
@@ -149,9 +156,7 @@ def get_products(
             )
         )
 
-    # =========================
     # CATEGORY FILTER
-    # =========================
 
     if category_id is not None:
 
@@ -169,9 +174,7 @@ def get_products(
             Product.category_id == category_id
         )
 
-    # =========================
     # PRICE FILTER
-    # =========================
 
     if min_price is not None:
         query = query.filter(
@@ -183,9 +186,7 @@ def get_products(
             Product.price <= max_price
         )
 
-    # =========================
     # RATING FILTER
-    # =========================
 
     if min_rating is not None:
 
@@ -201,9 +202,7 @@ def get_products(
             ) >= min_rating
         )
 
-    # =========================
     # TOTAL COUNT
-    # =========================
 
     count_query = query.order_by(None).subquery()
 
@@ -215,27 +214,16 @@ def get_products(
 
     total = total or 0
 
-    # =========================
     # SORTING
-    # =========================
 
-    sort_column = getattr(
-        Product,
-        sort_by
-    )
+    sort_column = getattr(Product, sort_by)
 
     if sort_order == "desc":
-        query = query.order_by(
-            sort_column.desc()
-        )
+        query = query.order_by(sort_column.desc())
     else:
-        query = query.order_by(
-            sort_column.asc()
-        )
+        query = query.order_by(sort_column.asc())
 
-    # =========================
     # PAGINATION
-    # =========================
 
     offset = (page - 1) * limit
 
@@ -245,24 +233,15 @@ def get_products(
         limit
     ).all()
 
-    # =========================
     # TOTAL PAGES
-    # =========================
 
-    pages = math.ceil(
-        total / limit
-    ) if total > 0 else 0
+    pages = math.ceil(total / limit) if total > 0 else 0
 
-    # =========================
     # RESPONSE
-    # =========================
 
     return ProductListResponse(
         items=[
-            build_product_response(
-                product,
-                db
-            )
+            build_product_response(product, db)
             for product in products
         ],
         page=page,
@@ -272,9 +251,9 @@ def get_products(
     )
 
 
-# =========================
+# =========================================
 # GET SINGLE PRODUCT
-# =========================
+# =========================================
 
 @router.get(
     "/{product_id}",
@@ -295,16 +274,13 @@ def get_product(
             detail="Product not found"
         )
 
-    return build_product_response(
-        product,
-        db
-    )
+    return build_product_response(product, db)
 
 
-# =========================
+# =========================================
 # CREATE PRODUCT
 # ADMIN ONLY
-# =========================
+# =========================================
 
 @router.post(
     "/",
@@ -342,23 +318,21 @@ def create_product(
         name=product_data.name.strip(),
         description=product_data.description,
         price=product_data.price,
-        category_id=product_data.category_id
+        category_id=product_data.category_id,
+        image_url=product_data.image_url
     )
 
     db.add(new_product)
     db.commit()
     db.refresh(new_product)
 
-    return build_product_response(
-        new_product,
-        db
-    )
+    return build_product_response(new_product, db)
 
 
-# =========================
+# =========================================
 # UPDATE PRODUCT
 # ADMIN ONLY
-# =========================
+# =========================================
 
 @router.put(
     "/{product_id}",
@@ -407,24 +381,20 @@ def update_product(
     product.description = product_data.description
     product.price = product_data.price
     product.category_id = product_data.category_id
+    product.image_url = product_data.image_url
 
     db.commit()
     db.refresh(product)
 
-    return build_product_response(
-        product,
-        db
-    )
+    return build_product_response(product, db)
 
 
-# =========================
+# =========================================
 # DELETE PRODUCT
 # ADMIN ONLY
-# =========================
+# =========================================
 
-@router.delete(
-    "/{product_id}"
-)
+@router.delete("/{product_id}")
 def delete_product(
     product_id: int,
     current_user=Depends(require_admin),

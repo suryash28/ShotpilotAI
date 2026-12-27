@@ -1,0 +1,584 @@
+[
+  {
+    "id": 13,
+    "name": "Acer Aspire 3",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 14,
+    "name": "HP 15s",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 15,
+    "name": "Dell Inspiron 15",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 16,
+    "name": "Lenovo IdeaPad Slim 3",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 17,
+    "name": "ASUS VivoBook 16",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 18,
+    "name": "HP Pavilion Plus",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 19,
+    "name": "Dell Vostro 3520",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 20,
+    "name": "Lenovo ThinkBook 14",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 21,
+    "name": "ASUS TUF Gaming F15",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 22,
+    "name": "Acer Nitro V",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 23,
+    "name": "Lenovo LOQ",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Lenovo+LOQ&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 24,
+    "name": "HP Victus 16",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=HP+Victus+16&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 25,
+    "name": "Dell G15 Gaming",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dell+G15+Gaming&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 26,
+    "name": "ASUS ROG Strix G16",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=ASUS+ROG+Strix+G16&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 27,
+    "name": "Acer Swift Go 14",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Acer+Swift+Go+14&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 28,
+    "name": "Samsung Galaxy A15",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Galaxy+A15&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 29,
+    "name": "Samsung Galaxy A35",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Galaxy+A35&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 30,
+    "name": "Apple iPhone 13",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+iPhone+13&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 31,
+    "name": "Apple iPhone 14",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+iPhone+14&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 32,
+    "name": "Apple iPhone 15",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+iPhone+15&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 33,
+    "name": "OnePlus Nord CE 4",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=OnePlus+Nord+CE+4&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 34,
+    "name": "OnePlus 12R",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=OnePlus+12R&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 35,
+    "name": "Google Pixel 8",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Google+Pixel+8&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 36,
+    "name": "Nothing Phone 2a",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nothing+Phone+2a&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 37,
+    "name": "Redmi Note 13",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Redmi+Note+13&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 38,
+    "name": "Realme 12 Pro",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Realme+12+Pro&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 39,
+    "name": "Motorola Edge 50",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Motorola+Edge+50&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 40,
+    "name": "Vivo V30",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vivo+V30&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 41,
+    "name": "OPPO Reno 11",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=OPPO+Reno+11&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 42,
+    "name": "Sony WH-CH520",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Sony+WH-CH520&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 43,
+    "name": "Boat Rockerz 450",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Boat+Rockerz+450&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 44,
+    "name": "Apple AirPods Pro",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+AirPods+Pro&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 45,
+    "name": "Samsung Galaxy Buds 2",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Galaxy+Buds+2&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 46,
+    "name": "OnePlus Buds 3",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=OnePlus+Buds+3&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 47,
+    "name": "Realme Buds Air 6",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Realme+Buds+Air+6&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 48,
+    "name": "Nothing Ear",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nothing+Ear&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 49,
+    "name": "Sennheiser HD 450BT",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Sennheiser+HD+450BT&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 50,
+    "name": "Logitech C270 Webcam",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Logitech+C270+Webcam&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 51,
+    "name": "Logitech C920 Webcam",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Logitech+C920+Webcam&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 52,
+    "name": "SanDisk Ultra 64GB",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=SanDisk+Ultra+64GB&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 53,
+    "name": "SanDisk Ultra 128GB",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=SanDisk+Ultra+128GB&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 54,
+    "name": "WD Elements 1TB",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=WD+Elements+1TB&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 55,
+    "name": "Seagate Expansion 2TB",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Seagate+Expansion+2TB&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 56,
+    "name": "Samsung T7 1TB",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+T7+1TB&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 57,
+    "name": "TP-Link Archer T3U",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=TP-Link+Archer+T3U&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 58,
+    "name": "AmazonBasics Laptop Stand",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=AmazonBasics+Laptop+Stand&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 59,
+    "name": "Anker USB-C Hub",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Anker+USB-C+Hub&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 60,
+    "name": "Apple iPad 10th Gen",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+iPad+10th+Gen&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 61,
+    "name": "Apple iPad Air",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+iPad+Air&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 62,
+    "name": "Samsung Galaxy Tab A9",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Galaxy+Tab+A9&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 63,
+    "name": "Samsung Galaxy Tab S9 FE",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Galaxy+Tab+S9+FE&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 64,
+    "name": "Lenovo Tab M11",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Lenovo+Tab+M11&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 65,
+    "name": "OnePlus Pad",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=OnePlus+Pad&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 66,
+    "name": "Xiaomi Pad 6",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Xiaomi+Pad+6&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 67,
+    "name": "Realme Pad 2",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 68,
+    "name": "Apple Watch SE",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 69,
+    "name": "Apple Watch Series 9",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 70,
+    "name": "Samsung Galaxy Watch 6",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 71,
+    "name": "Amazfit GTR 4",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 72,
+    "name": "Noise ColorFit Pro 5",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 73,
+    "name": "Boat Wave Call 2",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 74,
+    "name": "Fire-Boltt Phoenix",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 75,
+    "name": "Garmin Forerunner 55",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 76,
+    "name": "Sony DualSense Controller",
+    "status": "REVIEW_REQUIRED",
+    "candidates": []
+  },
+  {
+    "id": 77,
+    "name": "Xbox Wireless Controller",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Xbox+Wireless+Controller&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 78,
+    "name": "Logitech G29",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Logitech+G29&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 79,
+    "name": "Redgear Pro Controller",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Redgear+Pro+Controller&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 80,
+    "name": "Razer Kishi",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Razer+Kishi&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 81,
+    "name": "HyperX Cloud Stinger",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=HyperX+Cloud+Stinger&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 82,
+    "name": "Razer Kraken",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Razer+Kraken&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 83,
+    "name": "Cosmic Byte Nebula",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Cosmic+Byte+Nebula&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 84,
+    "name": "Samsung Crystal 43",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Crystal+43&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 85,
+    "name": "LG UR7500 43",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=LG+UR7500+43&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 86,
+    "name": "Sony Bravia X74L",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Sony+Bravia+X74L&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 87,
+    "name": "Xiaomi X Pro 55",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Xiaomi+X+Pro+55&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 88,
+    "name": "TCL C645 55",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=TCL+C645+55&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 89,
+    "name": "Hisense U7K 65",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Hisense+U7K+65&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 90,
+    "name": "Canon EOS 1500D",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Canon+EOS+1500D&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 91,
+    "name": "Canon EOS R50",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Canon+EOS+R50&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 92,
+    "name": "Sony Alpha A6400",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Sony+Alpha+A6400&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 93,
+    "name": "Nikon Z50",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nikon+Z50&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 94,
+    "name": "GoPro Hero 12",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=GoPro+Hero+12&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 95,
+    "name": "Philips Air Fryer",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Philips+Air+Fryer&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 96,
+    "name": "LG Microwave 20L",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=LG+Microwave+20L&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 97,
+    "name": "Samsung Refrigerator 183L",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Samsung+Refrigerator+183L&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 98,
+    "name": "Dyson V8 Vacuum",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dyson+V8+Vacuum&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 99,
+    "name": "Kent RO Purifier",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kent+RO+Purifier&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 100,
+    "name": "Logitech K120",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Logitech+K120&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 101,
+    "name": "Logitech M331",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Logitech+M331&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 102,
+    "name": "Razer DeathAdder Essential",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Razer+DeathAdder+Essential&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 103,
+    "name": "Redragon K552",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Redragon+K552&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 104,
+    "name": "Keychron K2",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Keychron+K2&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 105,
+    "name": "JBL Flip 6",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=JBL+Flip+6&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 106,
+    "name": "Sony SRS-XB100",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Sony+SRS-XB100&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 107,
+    "name": "Boat Stone 350",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Boat+Stone+350&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 108,
+    "name": "Marshall Emberton II",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Marshall+Emberton+II&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  },
+  {
+    "id": 109,
+    "name": "Bose SoundLink Flex",
+    "status": "ERROR",
+    "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Bose+SoundLink+Flex&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=800&format=json&formatversion=2"
+  }
+]

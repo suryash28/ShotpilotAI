@@ -1,184 +1,32 @@
-from backend.app.ai.rag.retriever import semantic_search
+from backend.app.ai.rag.retriever import semantic_search, detect_category
 
 
-def detect_category(user_requirement: str):
-    """
-    Detect the likely product category from the
-    user's natural-language requirement.
-    """
+def recommend_products(user_requirement: str, top_k: int = 3):
+    """Recommend only products that passed the retriever's constraints."""
+    if not isinstance(user_requirement, str) or not user_requirement.strip():
+        return {"success": False, "message": "Please provide your product requirements.", "recommendations": []}
 
-    text = user_requirement.lower()
+    if not isinstance(top_k, int) or isinstance(top_k, bool) or not 1 <= top_k <= 10:
+        return {"success": False, "message": "Please request between 1 and 10 products.", "recommendations": []}
 
-    # Laptop intent
-    laptop_keywords = [
-        "laptop",
-        "notebook",
-        "programming",
-        "machine learning",
-        "data science",
-        "coding",
-        "developer",
-        "development"
-    ]
-
-    if any(keyword in text for keyword in laptop_keywords):
-        return "Laptops"
-
-    # Smartphone intent
-    smartphone_keywords = [
-        "smartphone",
-        "phone",
-        "mobile",
-        "android",
-        "iphone"
-    ]
-
-    if any(keyword in text for keyword in smartphone_keywords):
-        return "Smartphones"
-
-    # Audio intent
-    audio_keywords = [
-        "headphone",
-        "headphones",
-        "earphone",
-        "earphones",
-        "earbuds",
-        "audio",
-        "music",
-        "speaker"
-    ]
-
-    if any(keyword in text for keyword in audio_keywords):
-        return "Audio"
-
-    # Monitor intent
-    monitor_keywords = [
-        "monitor",
-        "display",
-        "screen"
-    ]
-
-    if any(keyword in text for keyword in monitor_keywords):
-        return "Monitors"
-
-    # Accessories intent
-    accessory_keywords = [
-        "keyboard",
-        "mouse",
-        "accessory",
-        "accessories"
-    ]
-
-    if any(keyword in text for keyword in accessory_keywords):
-        return "Accessories"
-
-    return None
-
-
-def recommend_products(
-    user_requirement: str,
-    top_k: int = 3
-):
-    """
-    Recommend products based on natural-language
-    user requirements using semantic search and
-    category-aware filtering.
-    """
-
-    # ---------------------------------------------
-    # Validate input
-    # ---------------------------------------------
-
-    if not user_requirement.strip():
-
-        return {
-            "success": False,
-            "message": "Please provide your product requirements."
-        }
-
-    # ---------------------------------------------
-    # Detect product category
-    # ---------------------------------------------
-
-    detected_category = detect_category(
-        user_requirement
-    )
-
-    # ---------------------------------------------
-    # Retrieve more candidates from FAISS
-    #
-    # We retrieve all available products so that
-    # category filtering does not accidentally remove
-    # the correct products.
-    # ---------------------------------------------
-
-    results = semantic_search(
-        query=user_requirement,
-        top_k=13
-    )
-
+    results = semantic_search(user_requirement.strip(), top_k=top_k)
     if not results:
-
         return {
             "success": False,
-            "message": "No relevant products found."
+            "message": "No matching products were found in the current catalog for these requirements.",
+            "recommendations": [],
         }
 
-    # ---------------------------------------------
-    # Category filtering
-    # ---------------------------------------------
-
-    if detected_category:
-
-        category_results = []
-
-        for result in results:
-
-            product_information = result["text"]
-
-            if f"Category:\n{detected_category}" in product_information:
-
-                category_results.append(result)
-
-        # Use category-filtered results if available
-        if category_results:
-
-            results = category_results
-
-    # ---------------------------------------------
-    # Limit final recommendations
-    # ---------------------------------------------
-
-    results = results[:top_k]
-
-    # ---------------------------------------------
-    # Build recommendation response
-    # ---------------------------------------------
-
-    recommendations = []
-
-    for result in results:
-
-        recommendations.append(
-            {
-                "product_id": result["product_id"],
-                "similarity_score": result["score"],
-                "product_information": result["text"]
-            }
-        )
-
-    # ---------------------------------------------
-    # Final response
-    # ---------------------------------------------
-
-    response = {
+    return {
         "success": True,
         "requirement": user_requirement,
-        "recommendations": recommendations
+        "detected_category": detect_category(user_requirement),
+        "recommendations": [
+            {
+                "product_id": item["product_id"],
+                "similarity_score": item["score"],
+                "product_information": item["text"],
+            }
+            for item in results
+        ],
     }
-
-    if detected_category:
-
-        response["detected_category"] = detected_category
-
-    return response

@@ -16,8 +16,11 @@ class CartResponse(BaseModel):
 
 class CartItemDetail(BaseModel):
     cart_item_id: int
+    product_id: int
     product_variant_id: int
     product_name: str
+    category: str | None = None
+    image_url: str | None = None
     variant_name: str
     sku: str
     price: float

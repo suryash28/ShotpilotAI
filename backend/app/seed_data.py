@@ -238,10 +238,12 @@ def seed_database():
 
         db.rollback()
 
+
         print(
             f"\nSeeding failed: {str(e)}"
-        )
 
+        )
+        raise
     finally:
 
         db.close()
