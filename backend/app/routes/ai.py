@@ -16,7 +16,7 @@ from backend.app.models.user import User
 from backend.app.models.product import Product
 from backend.app.ai.agent.graph import run_agent
 from backend.app.ai.rag.recommendations import recommend_products
-from backend.app.ai.rag.retriever import detect_category
+from backend.app.ai.rag.retriever import detect_category, extract_budget
 
 
 router = APIRouter(
@@ -226,6 +226,56 @@ def build_product_cards(
         })
 
     return product_cards
+
+
+def build_catalog_match_cards(
+    query: str,
+    category_name: str,
+    db: Session,
+) -> list[dict]:
+    """Match direct product requests against the live database catalog.
+
+    The FAISS recommendation index can contain stale product IDs after a
+    production database is seeded or changed. Direct category requests must
+    therefore resolve and filter products using the database records that
+    power the storefront.
+    """
+    products = (
+        db.query(Product)
+        .filter(Product.category.has(name=category_name))
+        .order_by(Product.price.asc(), Product.id.asc())
+        .all()
+    )
+
+    max_budget = extract_budget(query)
+    normalized_query = query.lower()
+    gaming_laptop = (
+        category_name == "Laptops"
+        and "gaming" in normalized_query
+    )
+    gaming_terms = ("gaming", "rtx", "gtx", "geforce", "radeon rx", "arc graphics")
+    cards = []
+    for product in products:
+        if max_budget is not None and float(product.price) > max_budget:
+            continue
+
+        product_text = f"{product.name} {product.description or ''}".lower()
+        if gaming_laptop and not any(term in product_text for term in gaming_terms):
+            continue
+
+        cards.append({
+            "id": product.id,
+            "name": product.name,
+            "description": product.description,
+            "price": float(product.price),
+            "image_url": product.image_url,
+            "category_id": product.category_id,
+            "category": product.category.name if product.category else category_name,
+        })
+        if len(cards) == 6:
+            break
+
+    return cards
 
 
 def conversation_to_dict(conversation: AIConversation) -> dict:
@@ -473,11 +523,12 @@ def chat_with_agent(
         # BUILD PRODUCT CARDS
         # ------------------------------------------
 
-        product_cards = build_product_cards(
-            agent_state,
-            db
-        )
         if catalog_lookup_intent:
+            product_cards = build_catalog_match_cards(
+                user_message,
+                detect_category(user_message),
+                db,
+            )
             if product_cards:
                 assistant_response = (
                     "Here are matching products from our catalog:\n"
@@ -491,6 +542,11 @@ def chat_with_agent(
                     "I couldn't find products in the catalog that match that request. "
                     "Try another product type or add a budget."
                 )
+        else:
+            product_cards = build_product_cards(
+                agent_state,
+                db
+            )
 
         # The chat client renders the saved message list, so keep its final
         # assistant entry in sync with any verified response above.
@@ -552,3 +608,4 @@ def chat_with_agent(
                 "message. Please try again."
             )
         )
+
