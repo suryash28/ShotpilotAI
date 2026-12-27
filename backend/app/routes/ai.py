@@ -16,7 +16,12 @@ from backend.app.models.user import User
 from backend.app.models.product import Product
 from backend.app.ai.agent.graph import run_agent
 from backend.app.ai.rag.recommendations import recommend_products
-from backend.app.ai.rag.retriever import detect_category, extract_budget
+from backend.app.ai.rag.retriever import (
+    detect_category,
+    extract_budget,
+    get_requested_appliance,
+    APPLIANCE_GROUPS,
+)
 
 
 router = APIRouter(
@@ -254,12 +259,17 @@ def build_catalog_match_cards(
         and "gaming" in normalized_query
     )
     gaming_terms = ("gaming", "rtx", "gtx", "geforce", "radeon rx", "arc graphics")
+    requested_appliance = get_requested_appliance(query)
     cards = []
     for product in products:
         if max_budget is not None and float(product.price) > max_budget:
             continue
 
         product_text = f"{product.name} {product.description or ''}".lower()
+        if requested_appliance:
+            aliases = APPLIANCE_GROUPS[requested_appliance]
+            if not any(alias in product_text for alias in aliases):
+                continue
         if gaming_laptop and not any(term in product_text for term in gaming_terms):
             continue
 
