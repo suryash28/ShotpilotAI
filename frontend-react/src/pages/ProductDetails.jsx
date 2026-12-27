@@ -24,7 +24,7 @@ import {
   updateCartItem,
   getCategories,
 } from "../services/api";
-import CategoryArtwork from "../components/CategoryArtwork";
+import ProductArtwork from "../components/ProductArtwork";
 
 import { useAuth } from "../context/AuthContext";
 
@@ -254,11 +254,10 @@ export default function ProductDetails() {
           <div className="grid gap-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:grid-cols-2 md:p-10">
 
             {/* Product Image */}
-            <CategoryArtwork
+            <ProductArtwork
+              product={product}
               category={product.category}
-              imageUrl={product.image_url}
-              alt={product.image_url ? product.name : `${product.category} category artwork`}
-              showLabel={!product.image_url}
+              alt={`${product.name} product image`}
               className="min-h-80 rounded-2xl md:min-h-[450px]"
             />
 

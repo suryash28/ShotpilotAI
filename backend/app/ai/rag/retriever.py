@@ -1,4 +1,4 @@
-﻿import json
+import json
 import re
 
 import faiss
@@ -83,6 +83,10 @@ CATEGORY_KEYWORDS = {
     "Smartphones": [
         "smartphone",
         "smartphones",
+        "cell phone",
+        "cellphone",
+        "phones",
+        "phone",
         "mobile phone",
         "mobile",
         "iphone"
@@ -504,6 +508,13 @@ def semantic_search(
                 "Headphones & Earbuds"
             ):
                 allowed_categories.add("Audio")
+
+            if requested_category == "Gaming":
+                allowed_categories.update({
+                    "Gaming Accessories",
+                    "Keyboards & Mouse",
+                    "Accessories",
+                })
 
             if requested_category == (
                 "Keyboards & Mouse"

@@ -17,7 +17,7 @@ import {
   checkoutCart,
   applyCoupon,
 } from "../services/api";
-import CategoryArtwork from "../components/CategoryArtwork";
+import ProductArtwork from "../components/ProductArtwork";
 
 const initialForm = {
   full_name: "",
@@ -463,10 +463,14 @@ export default function Checkout() {
                       key={item.cart_item_id}
                       className="flex items-center justify-between gap-3 text-sm"
                     >
-                      <CategoryArtwork
+                      <ProductArtwork
+                        product={{
+                          id: item.product_id,
+                          name: item.product_name,
+                          image_url: item.image_url,
+                        }}
                         category={item.category}
-                        imageUrl={item.image_url}
-                        alt={item.image_url ? item.product_name : `${item.category || "Electronics"} category artwork`}
+                        alt={`${item.product_name} product image`}
                         className="h-12 w-12 shrink-0 rounded-lg"
                       />
                       <div>

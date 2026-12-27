@@ -16,7 +16,7 @@ import {
 
 import { useAIChat } from "../context/AIChatContext";
 import { useAuth } from "../context/AuthContext";
-import CategoryArtwork from "./CategoryArtwork";
+import ProductArtwork from "./ProductArtwork";
 import {
   addToCart,
   createCart,
@@ -488,10 +488,10 @@ export default function AIChatWidget() {
                                 key={product.id}
                                 className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
                               >
-                                <CategoryArtwork
+                                <ProductArtwork
+                                  product={product}
                                   category={product.category}
-                                  imageUrl={product.image_url}
-                                  alt={product.image_url ? product.name : `${product.category || "Electronics"} category artwork`}
+                                  alt={`${product.name} product image`}
                                   className="h-36 w-full"
                                 />
 

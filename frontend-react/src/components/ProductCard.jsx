@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Star } from "lucide-react";
 
-import CategoryArtwork from "./CategoryArtwork";
+import ProductArtwork from "./ProductArtwork";
 
 const formatPrice = (amount) =>
   `₹${Number(amount || 0).toLocaleString("en-IN", {
@@ -21,11 +21,10 @@ export default function ProductCard({ product }) {
         aria-label={`View ${product.name}`}
         className="relative block"
       >
-        <CategoryArtwork
+        <ProductArtwork
+          product={product}
           category={category}
-          imageUrl={product.image_url}
-          alt={product.image_url ? product.name : `${category} category artwork`}
-          showLabel={!product.image_url}
+          alt={`${product.name} product image`}
           className="h-56 w-full"
         />
         <span className="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-slate-700 shadow-sm transition group-hover:bg-blue-600 group-hover:text-white">

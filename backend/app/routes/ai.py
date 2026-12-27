@@ -1,5 +1,6 @@
 
 from datetime import datetime, timezone
+import re
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
@@ -15,6 +16,7 @@ from backend.app.models.user import User
 from backend.app.models.product import Product
 from backend.app.ai.agent.graph import run_agent
 from backend.app.ai.rag.recommendations import recommend_products
+from backend.app.ai.rag.retriever import detect_category
 
 
 router = APIRouter(
@@ -403,30 +405,61 @@ def chat_with_agent(
 
     try:
 
-        result = run_agent(
-            user_input=user_message,
-            user_id=authenticated_user_id,
-            previous_state=previous_state
+        transaction_intent = re.search(
+            r"\b(add|remove|update|cart|checkout|coupon|buy|purchase|order|pay)\b",
+            user_message,
+            re.IGNORECASE,
+        )
+        catalog_lookup_intent = (
+            detect_category(user_message) is not None
+            and transaction_intent is None
         )
 
-        if not isinstance(result, dict):
-            raise RuntimeError(
-                "Invalid response from AI agent."
+        if catalog_lookup_intent:
+            # A direct product request is answered from the filtered catalog,
+            # without asking the language model to choose a tool or category.
+            recommendation_result = recommend_products(
+                user_message,
+                top_k=6,
+            )
+            assistant_response = "Matching catalog products are being verified."
+            agent_state = {
+                "messages": [
+                    *(previous_state.get("messages", []) or []),
+                    {"role": "user", "content": user_message},
+                    {"role": "assistant", "content": assistant_response},
+                ],
+                "tool_results": [{
+                    "tool": "recommend_products",
+                    "result": recommendation_result,
+                }],
+                "coupon_code": previous_state.get("coupon_code"),
+            }
+        else:
+            result = run_agent(
+                user_input=user_message,
+                user_id=authenticated_user_id,
+                previous_state=previous_state
             )
 
-        assistant_response = result.get("response", "")
+            if not isinstance(result, dict):
+                raise RuntimeError(
+                    "Invalid response from AI agent."
+                )
 
-        if not isinstance(assistant_response, str):
-            raise RuntimeError(
-                "AI agent returned an invalid response."
-            )
+            assistant_response = result.get("response", "")
 
-        agent_state = result.get("state", {})
+            if not isinstance(assistant_response, str):
+                raise RuntimeError(
+                    "AI agent returned an invalid response."
+                )
 
-        if not isinstance(agent_state, dict):
-            raise RuntimeError(
-                "AI agent returned an invalid state."
-            )
+            agent_state = result.get("state", {})
+
+            if not isinstance(agent_state, dict):
+                raise RuntimeError(
+                    "AI agent returned an invalid state."
+                )
 
         # ------------------------------------------
         # EXTRACT CHAT HISTORY
@@ -444,40 +477,20 @@ def chat_with_agent(
             agent_state,
             db
         )
-
-        # The language model may choose the keyword search tool even when a
-        # shopper gives a natural-language request. Use the catalog retriever
-        # for explicit find/recommend prompts so valid matches are not lost or
-        # paired with a contradictory "no products" answer.
-        search_intent = any(
-            phrase in user_message.lower()
-            for phrase in (
-                "find", "search", "looking for", "look for",
-                "recommend", "suggest", "show me", "shop for",
-            )
-        )
-        if search_intent:
-            recommendation_result = recommend_products(
-                user_message,
-                top_k=4
-            )
-            if recommendation_result.get("success"):
-                fallback_state = {
-                    "tool_results": [{
-                        "tool": "recommend_products",
-                        "result": recommendation_result
-                    }]
-                }
-                fallback_cards = build_product_cards(
-                    fallback_state,
-                    db
-                )
-                if fallback_cards:
-                    product_cards = fallback_cards
-                    assistant_response = "Here are matching products from our catalog:\n" + "\n".join(
+        if catalog_lookup_intent:
+            if product_cards:
+                assistant_response = (
+                    "Here are matching products from our catalog:\n"
+                    + "\n".join(
                         f"- {card['name']} — ₹{card['price']:,.0f}"
-                        for card in fallback_cards
+                        for card in product_cards
                     )
+                )
+            else:
+                assistant_response = (
+                    "I couldn't find products in the catalog that match that request. "
+                    "Try another product type or add a budget."
+                )
 
         # The chat client renders the saved message list, so keep its final
         # assistant entry in sync with any verified response above.

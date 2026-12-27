@@ -551,18 +551,25 @@ def grounded_tool_response(tool_results, state):
     last_mutation = None
     cart_after = None
     catalog_search_tools = {"product_search", "semantic_product_search", "recommend_products"}
+
+    def catalog_items(result):
+        if isinstance(result, list):
+            return result
+        if isinstance(result, dict):
+            return result.get("recommendations", result.get("results", []))
+        return []
+
     has_verified_catalog_matches = any(
         entry.get("tool") in catalog_search_tools
         and not _tool_error(entry.get("result"))
-        and isinstance(entry.get("result"), dict)
-        and bool(_catalog_lines(entry["result"].get("recommendations", [])))
+        and bool(_catalog_lines(catalog_items(entry.get("result"))))
         for entry in tool_results
     )
     for entry in tool_results:
         name, result = entry["tool"], entry["result"]
         error = _tool_error(result)
         if name in catalog_search_tools:
-            items = result.get("recommendations", []) if isinstance(result, dict) else result
+            items = catalog_items(result)
             if error or not isinstance(items, list) or not items:
                 if not has_verified_catalog_matches:
                     sections.append("I couldn't find matching products in the current catalog for those requirements.")

@@ -15,6 +15,14 @@ import {
 import { useAIChat } from "../context/AIChatContext";
 import { useAuth } from "../context/AuthContext";
 
+const categoryLinks = [
+  { label: "Electronics", category: "electronics" },
+  { label: "Fashion", category: "fashion" },
+  { label: "Home & Living", category: "home" },
+  { label: "Accessories", category: "accessories" },
+  { label: "Gaming", category: "gaming" },
+];
+
 export default function Navbar() {
   const [search, setSearch] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
@@ -36,7 +44,8 @@ export default function Navbar() {
     openChat();
   };
 
-  const handleSearch = () => {
+  const handleSearch = (event) => {
+    event?.preventDefault();
     if (!search.trim()) return;
 
     navigate(`/products?search=${encodeURIComponent(search.trim())}`);
@@ -184,15 +193,37 @@ export default function Navbar() {
         <nav className="hidden items-center gap-8 pb-4 text-sm font-medium text-slate-600 md:flex">
           <Link to="/" className="text-blue-600">Home</Link>
           <Link to="/products" className="hover:text-blue-600">All Products</Link>
-          <Link to="/products?category=electronics" className="hover:text-blue-600">Electronics</Link>
-          <Link to="/products?category=fashion" className="hover:text-blue-600">Fashion</Link>
-          <Link to="/products?category=home" className="hover:text-blue-600">Home & Living</Link>
-          <Link to="/products?category=accessories" className="hover:text-blue-600">Accessories</Link>
+          {categoryLinks.map(({ label, category }) => (
+            <Link
+              key={category}
+              to={`/products?category=${category}`}
+              className="hover:text-blue-600"
+            >
+              {label}
+            </Link>
+          ))}
         </nav>
 
         {/* Mobile Menu */}
         {menuOpen && (
           <div className="flex flex-col gap-4 border-t border-slate-100 py-5 text-sm md:hidden">
+
+            <form onSubmit={handleSearch} className="flex gap-2">
+              <input
+                type="search"
+                value={search}
+                onChange={(event) => setSearch(event.target.value)}
+                placeholder="Search products..."
+                aria-label="Search products"
+                className="min-w-0 flex-1 rounded-lg border border-slate-200 px-3 py-2 outline-none focus:border-blue-500"
+              />
+              <button
+                type="submit"
+                className="rounded-lg bg-blue-600 px-3 py-2 font-semibold text-white"
+              >
+                Search
+              </button>
+            </form>
 
             <Link to="/" onClick={() => setMenuOpen(false)}>
               Home
@@ -201,6 +232,16 @@ export default function Navbar() {
             <Link to="/products" onClick={() => setMenuOpen(false)}>
               All Products
             </Link>
+
+            {categoryLinks.map(({ label, category }) => (
+              <Link
+                key={category}
+                to={`/products?category=${category}`}
+                onClick={() => setMenuOpen(false)}
+              >
+                {label}
+              </Link>
+            ))}
 
             <Link to="/cart" onClick={() => setMenuOpen(false)}>
               Cart

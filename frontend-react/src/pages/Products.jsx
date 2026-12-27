@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 
 import Navbar from "../components/Navbar";
@@ -153,7 +153,13 @@ export default function Products() {
       const productCategoryKey = normalizeCategory(productCategory);
       const isElectronicsGroup =
         selectedCategoryKey === "electronics" &&
-        !["fashion", "homeandliving", "accessories"].includes(
+        ![
+          "fashion",
+          "homeandliving",
+          "accessories",
+          "gaming",
+          "gamingaccessories",
+        ].includes(
           productCategoryKey
         );
 

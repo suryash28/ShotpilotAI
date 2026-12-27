@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import CategoryArtwork from "../components/CategoryArtwork";
+import ProductArtwork from "../components/ProductArtwork";
 import {
   getCarts,
   getCartDetails,
@@ -217,10 +217,14 @@ export default function Cart() {
                   >
                     <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
                       <div className="flex items-start gap-4">
-                        <CategoryArtwork
+                        <ProductArtwork
+                          product={{
+                            id: item.product_id,
+                            name: item.product_name,
+                            image_url: item.image_url,
+                          }}
                           category={item.category}
-                          imageUrl={item.image_url}
-                          alt={item.image_url ? item.product_name : `${item.category || "Electronics"} category artwork`}
+                          alt={`${item.product_name} product image`}
                           className="h-20 w-20 shrink-0 rounded-xl"
                         />
 
