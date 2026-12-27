@@ -151,6 +151,7 @@ export default function Products() {
         categoryMap[selectedCategory] || selectedCategory;
       const selectedCategoryKey = normalizeCategory(selectedCategoryName);
       const productCategoryKey = normalizeCategory(productCategory);
+      const productText = `${product.name || ""} ${product.description || ""}`.toLowerCase();
       const isElectronicsGroup =
         selectedCategoryKey === "electronics" &&
         ![
@@ -162,12 +163,27 @@ export default function Products() {
         ].includes(
           productCategoryKey
         );
+      const isHomeGroup =
+        selectedCategoryKey === "homeandliving" &&
+        ["homeandliving", "homeappliances"].includes(productCategoryKey);
+      const isAccessoriesGroup =
+        selectedCategoryKey === "accessories" &&
+        ["accessories", "computeraccessories"].includes(productCategoryKey);
+      const isGamingGroup =
+        selectedCategoryKey === "gaming" &&
+        (productCategoryKey === "gaming" ||
+          productCategoryKey === "gamingaccessories" ||
+          (productCategoryKey === "laptops" &&
+            /gaming|rtx|gtx|geforce|radeon rx|arc graphics/.test(productText)));
 
       const categoryMatch =
         selectedCategory === "all" ||
         productCategoryKey === selectedCategoryKey ||
         String(product.category_id) === selectedCategory ||
-        isElectronicsGroup;
+        isElectronicsGroup ||
+        isHomeGroup ||
+        isAccessoriesGroup ||
+        isGamingGroup;
 
       const searchText = [
         product.name,
@@ -278,3 +294,4 @@ export default function Products() {
     </>
   );
 }
+
