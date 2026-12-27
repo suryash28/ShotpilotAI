@@ -165,6 +165,20 @@ export default function Navbar() {
 
         </div>
 
+        {/* Keep the main destinations visible on small screens even when the
+            expandable category menu is closed. */}
+        <nav className="flex items-center justify-around border-y border-slate-100 py-2 text-sm font-semibold text-slate-700 md:hidden" aria-label="Quick navigation">
+          <Link to="/" onClick={() => setMenuOpen(false)} className="rounded-md px-3 py-2 hover:bg-blue-50 hover:text-blue-700">
+            Home
+          </Link>
+          <Link to="/products" onClick={() => setMenuOpen(false)} className="rounded-md px-3 py-2 hover:bg-blue-50 hover:text-blue-700">
+            Products
+          </Link>
+          <Link to="/cart" onClick={() => setMenuOpen(false)} className="rounded-md px-3 py-2 hover:bg-blue-50 hover:text-blue-700">
+            Cart
+          </Link>
+        </nav>
+
         {/* Mobile Search */}
         <div className="pb-3 md:hidden">
           <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 px-3">
@@ -290,3 +304,4 @@ export default function Navbar() {
     </header>
   );
 }
+
