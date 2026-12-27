@@ -24,6 +24,15 @@ function hashText(value) {
   return hash >>> 0;
 }
 
+function productImageKey(name) {
+  return String(name || "product")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "") || "product";
+}
+
 function visualType(name = "", description = "") {
   // Classify from the item itself. A broad category such as "Home & Living"
   // must never turn a microwave into a shirt or a laptop into a plant.
@@ -173,7 +182,7 @@ export default function ProductArtwork({
   const seed = hashText(`${productId}:${category}:${name}`);
   const palette = palettes[seed % palettes.length];
   const type = visualType(name, description);
-  const imageUrl = `/product-images/product-${productId}.svg`;
+  const imageUrl = `/product-images/product-${productImageKey(name)}.svg`;
 
   if (failedUrl !== imageUrl) {
     return (

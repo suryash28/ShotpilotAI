@@ -11,7 +11,9 @@ a microwave look like clothing.
 import hashlib
 import html
 import os
+import re
 import sqlite3
+import unicodedata
 from pathlib import Path
 
 
@@ -77,6 +79,12 @@ def product_kind(name: str, description: str = "") -> str:
         if any(needle in text for needle in needles):
             return kind
     return "box"
+
+
+def product_slug(name: str) -> str:
+    normalized = unicodedata.normalize("NFKD", name)
+    ascii_name = normalized.encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9]+", "-", ascii_name).strip("-") or "product"
 
 
 def artwork(kind: str, name: str, product_id: int) -> str:
@@ -151,9 +159,12 @@ def main() -> None:
         products = connection.execute(
             "SELECT id, name, COALESCE(description, '') FROM products ORDER BY id"
         ).fetchall()
+    # Remove only old generated product illustrations, not other public assets.
+    for old_art in OUTPUT.glob("product-*.svg"):
+        old_art.unlink()
     for product_id, name, description in products:
         kind = product_kind(name, description)
-        (OUTPUT / f"product-{product_id}.svg").write_text(
+        (OUTPUT / f"product-{product_slug(name)}.svg").write_text(
             artwork(kind, name, product_id), encoding="utf-8"
         )
     print(f"Generated {len(products)} product-specific SVG images in {OUTPUT}")
